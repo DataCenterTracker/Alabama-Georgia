@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-17",
+ "generated": "2026-12-01",
  "records": [
   {
    "id": "4am-development-burkhalter-road-statesboro-ga",
@@ -1213,8 +1213,29 @@
    "announced_date": "2025-08",
    "regulatory_body": null,
    "description": "Cango GreenVolt Soperton Facility is a cryptocurrency mining facility operating in Soperton, Treutlen County, GA, developed by Cango Inc.. The project represents 50 MW of planned capacity. It was first announced in 2025. Cango Inc. (NYSE: CANG) acquired this ~50 MW air-cooled bitcoin mining facility from LN Compute for $19.5M cash (agreement July 2025, closed August 2025); held via subsidiary GreenVolt Technology LLC, seller entity LN Energy 3, LLC. 30 MW self-mining / 20 MW third-party hosting; already operational and had previously hosted Cango's own miners.",
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-10-22",
+     "event": "A fire, believed electrical, broke out at the facility at 881 Commerce Drive; two contractors were flown to Augusta, one with burns over 60 percent of his body.",
+     "category": "Incident",
+     "url": "https://www.theenergymag.com/news/market-news/contractor-die-cango-georgia-bitcoin-mine-fire"
+    },
+    {
+     "date": "2026-11",
+     "event": "Contractor Feng Li, 54, died of septic shock from his burns; the State Fire Marshal and OSHA are investigating. The site also hosts part of Cango's GPU computing business, which began commercial service Sept. 3.",
+     "category": "Incident",
+     "url": "https://www.theenergymag.com/news/market-news/contractor-die-cango-georgia-bitcoin-mine-fire"
+    }
+   ],
    "related_news": [
+    {
+     "url": "https://www.theenergymag.com/news/market-news/contractor-die-cango-georgia-bitcoin-mine-fire",
+     "outlet": "The Energy Mag",
+     "headline": "Contractor Dies After Fire at Cango's Georgia Bitcoin Mine",
+     "summary": "A contractor died after a fire at Cango's Georgia bitcoin mine; OSHA investigating.",
+     "date": "2026-11-26",
+     "needs_headline": false
+    },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1725123/000110465926041972/cang-20251231x20f.htm",
      "outlet": "Cango Inc. / SEC EDGAR",
@@ -1505,8 +1526,23 @@
    "announced_date": "2022-10-08",
    "regulatory_body": null,
    "description": "CleanSpark Sandersville Bitcoin Mining Facility is a cryptocurrency mining facility operating in Sandersville, Washington County, GA, developed by CleanSpark, Inc.. The project represents 250 MW of planned capacity. It was first announced in 2022. Acquired Oct 8, 2022 from Mawson Infrastructure Group subsidiaries; ~16.35 leased acres plus an additional purchase of the same acreage plus ~10 more acres from the Development Authority of Washington County (per FY2024 10-K). Buyer entity CSRE Properties Sandersville, LLC (this same entity later served as buyer for the unrelated Twin City, GA acquisition — entity name is not 1:1 with site name).",
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-07-14",
+     "event": "CleanSpark signed a 20-year triple-net lease with an unnamed investment-grade global technology company for 175 MW of critical IT load, worth ~$6.6 billion over the initial term; deliveries begin Q4 2027.",
+     "category": "Deal / financing",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000827876/000119312526302448/clsk-ex99_1.htm"
+    }
+   ],
    "related_news": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0000827876/000119312526302448/clsk-ex99_1.htm",
+     "outlet": "CleanSpark (SEC 8-K)",
+     "headline": null,
+     "summary": "CleanSpark signed a 20-year, $6.6 billion lease for 175 MW of AI/HPC capacity at Sandersville with an unnamed global tech company.",
+     "date": "2026-07-14",
+     "needs_headline": true
+    },
     {
      "url": "https://www.gpb.org/news/2025/12/04/the-costs-of-crypto-mining-in-georgia-will-it-be-regulated-along-new-data-center",
      "outlet": "Georgia Public Broadcasting",
@@ -1750,128 +1786,42 @@
      "event": "Trade press reports the campus is planned at 1 GW with potential to reach 1.5 GW and first operations in late 2028; Cloverleaf's agreements commit to at least $16 billion of investment within seven years of the placed-in-service date.",
      "category": "Developer announcement",
      "url": "https://www.datacenterdigest.net/lambda-takes-over-1gw-project-red-clay-data-center-campus-in-alabama/"
+    },
+    {
+     "date": "2026-11-23",
+     "event": "Cloverleaf Infrastructure pledged $1 million toward Lowndes County wastewater needs, starting with a $500,000 grant to the Lowndes County Unincorporated Wastewater Program.",
+     "category": "Developer response",
+     "url": "https://www.wsfa.com/2026/12/01/project-red-clay-funding-aims-improve-lowndes-county-wastewater-systems/"
+    },
+    {
+     "date": "2026-11-23",
+     "event": "County Commission voted 3-2 to table a resolution reaffirming support for Project Red Clay and voted on the same split to remove all funding for the Lowndes County Economic Development Commission from the 2026-27 budget; next meeting Dec. 14.",
+     "category": "Vote",
+     "url": "https://yellowhammernews.com/lowndes-county-commission-tables-support-for-project-red-clay-cuts-off-its-economic-development-board/"
+    },
+    {
+     "date": "2026-11-24",
+     "event": "Protect Lowndes County's revised petition demands the county name every company behind the project and cites reports that it asked Alabama Power for 1,500 MW and the Pintlala Water System for 100,000 gallons a day.",
+     "category": "Community",
+     "url": null
     }
    ],
    "related_news": [
     {
-     "url": "https://www.wsfa.com/2026/10/28/proceedings-begin-lawsuit-accusing-lowndes-county-commission-violating-open-meetings-act-approve-data-center/",
+     "url": "https://www.wsfa.com/2026/12/01/project-red-clay-funding-aims-improve-lowndes-county-wastewater-systems/",
      "outlet": "WSFA 12",
-     "headline": null,
-     "summary": "Hearing continued to Dec. 2 at 1:30 p.m.; defense had not reviewed exhibits and plaintiffs are seeking a property-value expert witness.",
-     "date": "2026-10-28",
-     "needs_headline": true
-    },
-    {
-     "url": "https://www.wsfa.com/2026/10/20/lowndes-county-commission-approves-minutes-advancing-red-clay-data-center-residents-protest/",
-     "outlet": "WSFA 12",
-     "headline": null,
-     "summary": "Commission approved the Oct. 13 minutes 3-2 at a special meeting as ~125 residents protested; Cloverleaf CEO David Berry promised ongoing communication. Construction slated to begin early 2027.",
-     "date": "2026-10-20",
-     "needs_headline": true
-    },
-    {
-     "url": "https://govtech.com/artificial-intelligence/lowndes-county-ala-approves-1-1b-in-data-center-tax-breaks",
-     "outlet": "GovTech (AL.com)",
-     "headline": "Lowndes County, Ala., approves $1.1B in data center tax breaks",
-     "summary": "Lowndes County, Ala., approves $1.1B in data center tax breaks",
-     "date": null,
+     "headline": "Project Red Clay funding aims to improve Lowndes County wastewater systems",
+     "summary": "Cloverleaf pledges $1 million toward Lowndes County wastewater systems, starting with a $500,000 grant for low-income homes with failing septic.",
+     "date": "2026-11-30",
      "needs_headline": false
     },
     {
-     "url": "https://www.newsfromthestates.com/article/lowndes-county-commission-sued-over-approval-hyperscale-data-center",
-     "outlet": "States Newsroom",
-     "headline": null,
-     "summary": "Residents Marie Barnes and Felicia Williams sued the commission under the Alabama Open Meetings Act; presiding judge recused and retired Circuit Judge Collins Pettaway Jr. was appointed.",
-     "date": "2026-10-18",
-     "needs_headline": true
-    },
-    {
-     "url": "https://aldailynews.com/lowndes-county-commission-approves-controversial-project-red-clay-data-center/",
-     "outlet": "Alabama Daily News",
-     "headline": null,
-     "summary": "Lowndes County Commission approved the project development agreement and 20-year, 50% tax abatement 3-2 at a 10-minute regular meeting; agenda had listed only a resolution to call a later special meeting.",
-     "date": "2026-10-13",
-     "needs_headline": true
-    },
-    {
-     "url": "https://www.wbhm.org/local-news/2026-08-22/proposed-data-centers-could-use-more-electricity-than-all-alabama-homes-combined-who-will-pay",
-     "outlet": "WBHM",
-     "headline": "Proposed data centers could use more electricity than all Alabama homes combined. Who will pay?",
-     "summary": "Proposed data centers could use more electricity than all Alabama homes combined. Who will pay?",
-     "date": "2026-08-22",
-     "needs_headline": false
-    },
-    {
-     "url": "https://insideclimatenews.org/news/19082026/alabama-power-proposed-data-centers-utility-bills/",
-     "outlet": "Inside Climate News",
-     "headline": "Proposed Data Centers Could Use More Electricity Than All Alabama Homes Combined, Analysis Shows. Who Will Pay?",
-     "summary": "Proposed Data Centers Could Use More Electricity Than All Alabama Homes Combined, Analysis Shows. Who Will Pay?",
-     "date": "2026-08-19",
-     "needs_headline": false
-    },
-    {
-     "url": "https://redclaydatacenter.com/",
-     "outlet": "Cloverleaf Infrastructure",
-     "headline": "Home - Project Red Clay (developer's project site)",
-     "summary": "Home - Project Red Clay (developer's project site)",
-     "date": null,
-     "needs_headline": false
-    },
-    {
-     "url": "https://www.wsfa.com/2026/06/04/cloverleaf-responds-lowndes-county-data-center-concerns-after-weeks-resident-pushback/",
-     "outlet": "WSFA 12",
-     "headline": "Cloverleaf responds to Lowndes County data center concerns after weeks of resident pushback (4 June 2026)",
-     "summary": "Cloverleaf responds to Lowndes County data center concerns after weeks of resident pushback (4 June 2026)",
-     "date": "2026-06-04",
-     "needs_headline": false
-    },
-    {
-     "url": "https://www.route-fifty.com/artificial-intelligence/2026/08/lowndes-county-residents-demand-transparency-hyperscale-data-center-development/415617/",
-     "outlet": "Route Fifty",
-     "headline": "Lowndes County residents demand transparency in hyperscale data center development (25 Aug 2026)",
-     "summary": "Lowndes County residents demand transparency in hyperscale data center development (25 Aug 2026)",
-     "date": "2026-08",
-     "needs_headline": false
-    },
-    {
-     "url": "https://yellowhammernews.com/mystery-data-center-could-receive-30-year-tax-break-beside-sacred-selma-march-ground/",
+     "url": "https://yellowhammernews.com/lowndes-county-commission-tables-support-for-project-red-clay-cuts-off-its-economic-development-board/",
      "outlet": "Yellowhammer News",
-     "headline": "Mystery data center could receive 30-year tax break beside sacred Selma march ground",
-     "summary": "Mystery data center could receive 30-year tax break beside sacred Selma march ground",
-     "date": null,
+     "headline": "Lowndes County Commission tables support for Project Red Clay, fires its economic development board",
+     "summary": "Commission tables support resolution 3-2 and cuts off funding for its economic development board; Commissioner Jackson says he opposes data centers in rural areas.",
+     "date": "2026-11-30",
      "needs_headline": false
-    },
-    {
-     "url": "https://www.wsfa.com/2026/10/13/lowndes-county-commission-approves-data-center-deal/",
-     "outlet": "WSFA 12",
-     "headline": null,
-     "summary": "1,500 MW requested from Alabama Power.",
-     "date": "2026-10-13",
-     "needs_headline": true
-    },
-    {
-     "url": "https://alabamareflector.com/2026/10/15/lowndes-commission-approves-1-15-billion-tax-break-for-a-data-center-despite-pushback/",
-     "outlet": "Alabama Reflector",
-     "headline": null,
-     "summary": "1,500 MW requested from Alabama Power.",
-     "date": "2026-10-15",
-     "needs_headline": true
-    },
-    {
-     "url": "https://www.waka.com/2026/10/15/lowndes-co-commission-approves-controversial-data-center/",
-     "outlet": "Waka",
-     "headline": null,
-     "summary": "1,500 MW requested from Alabama Power.",
-     "date": "2026-10-15",
-     "needs_headline": true
-    },
-    {
-     "url": "https://www.selc.org/press-release/data-center-gets-massive-tax-break-in-surprise-vote-by-lowndes-commission/",
-     "outlet": "Southern Environmental Law Center",
-     "headline": null,
-     "summary": "1,500 MW requested from Alabama Power.",
-     "date": null,
-     "needs_headline": true
     },
     {
      "url": "https://www.alreporter.com/2026/11/06/lowndes-county-commission-sued-for-second-time-over-data-center-tax-break",
@@ -1896,6 +1846,126 @@
      "summary": "Lambda projects $2.8B in local tax revenue through 2049, including $1.6B for Lowndes County schools; $10M community benefits fund.",
      "date": "2026-11-04",
      "needs_headline": false
+    },
+    {
+     "url": "https://www.wsfa.com/2026/10/28/proceedings-begin-lawsuit-accusing-lowndes-county-commission-violating-open-meetings-act-approve-data-center/",
+     "outlet": "WSFA 12",
+     "headline": null,
+     "summary": "Hearing continued to Dec. 2 at 1:30 p.m.; defense had not reviewed exhibits and plaintiffs are seeking a property-value expert witness.",
+     "date": "2026-10-28",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.wsfa.com/2026/10/20/lowndes-county-commission-approves-minutes-advancing-red-clay-data-center-residents-protest/",
+     "outlet": "WSFA 12",
+     "headline": null,
+     "summary": "Commission approved the Oct. 13 minutes 3-2 at a special meeting as ~125 residents protested; Cloverleaf CEO David Berry promised ongoing communication. Construction slated to begin early 2027.",
+     "date": "2026-10-20",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.newsfromthestates.com/article/lowndes-county-commission-sued-over-approval-hyperscale-data-center",
+     "outlet": "States Newsroom",
+     "headline": null,
+     "summary": "Residents Marie Barnes and Felicia Williams sued the commission under the Alabama Open Meetings Act; presiding judge recused and retired Circuit Judge Collins Pettaway Jr. was appointed.",
+     "date": "2026-10-18",
+     "needs_headline": true
+    },
+    {
+     "url": "https://alabamareflector.com/2026/10/15/lowndes-commission-approves-1-15-billion-tax-break-for-a-data-center-despite-pushback/",
+     "outlet": "Alabama Reflector",
+     "headline": null,
+     "summary": "1,500 MW requested from Alabama Power.",
+     "date": "2026-10-15",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.waka.com/2026/10/15/lowndes-co-commission-approves-controversial-data-center/",
+     "outlet": "Waka",
+     "headline": null,
+     "summary": "1,500 MW requested from Alabama Power.",
+     "date": "2026-10-15",
+     "needs_headline": true
+    },
+    {
+     "url": "https://aldailynews.com/lowndes-county-commission-approves-controversial-project-red-clay-data-center/",
+     "outlet": "Alabama Daily News",
+     "headline": null,
+     "summary": "Lowndes County Commission approved the project development agreement and 20-year, 50% tax abatement 3-2 at a 10-minute regular meeting; agenda had listed only a resolution to call a later special meeting.",
+     "date": "2026-10-13",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.wsfa.com/2026/10/13/lowndes-county-commission-approves-data-center-deal/",
+     "outlet": "WSFA 12",
+     "headline": null,
+     "summary": "1,500 MW requested from Alabama Power.",
+     "date": "2026-10-13",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.wbhm.org/local-news/2026-08-22/proposed-data-centers-could-use-more-electricity-than-all-alabama-homes-combined-who-will-pay",
+     "outlet": "WBHM",
+     "headline": "Proposed data centers could use more electricity than all Alabama homes combined. Who will pay?",
+     "summary": "Proposed data centers could use more electricity than all Alabama homes combined. Who will pay?",
+     "date": "2026-08-22",
+     "needs_headline": false
+    },
+    {
+     "url": "https://insideclimatenews.org/news/19082026/alabama-power-proposed-data-centers-utility-bills/",
+     "outlet": "Inside Climate News",
+     "headline": "Proposed Data Centers Could Use More Electricity Than All Alabama Homes Combined, Analysis Shows. Who Will Pay?",
+     "summary": "Proposed Data Centers Could Use More Electricity Than All Alabama Homes Combined, Analysis Shows. Who Will Pay?",
+     "date": "2026-08-19",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.route-fifty.com/artificial-intelligence/2026/08/lowndes-county-residents-demand-transparency-hyperscale-data-center-development/415617/",
+     "outlet": "Route Fifty",
+     "headline": "Lowndes County residents demand transparency in hyperscale data center development (25 Aug 2026)",
+     "summary": "Lowndes County residents demand transparency in hyperscale data center development (25 Aug 2026)",
+     "date": "2026-08",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wsfa.com/2026/06/04/cloverleaf-responds-lowndes-county-data-center-concerns-after-weeks-resident-pushback/",
+     "outlet": "WSFA 12",
+     "headline": "Cloverleaf responds to Lowndes County data center concerns after weeks of resident pushback (4 June 2026)",
+     "summary": "Cloverleaf responds to Lowndes County data center concerns after weeks of resident pushback (4 June 2026)",
+     "date": "2026-06-04",
+     "needs_headline": false
+    },
+    {
+     "url": "https://govtech.com/artificial-intelligence/lowndes-county-ala-approves-1-1b-in-data-center-tax-breaks",
+     "outlet": "GovTech (AL.com)",
+     "headline": "Lowndes County, Ala., approves $1.1B in data center tax breaks",
+     "summary": "Lowndes County, Ala., approves $1.1B in data center tax breaks",
+     "date": null,
+     "needs_headline": false
+    },
+    {
+     "url": "https://redclaydatacenter.com/",
+     "outlet": "Cloverleaf Infrastructure",
+     "headline": "Home - Project Red Clay (developer's project site)",
+     "summary": "Home - Project Red Clay (developer's project site)",
+     "date": null,
+     "needs_headline": false
+    },
+    {
+     "url": "https://yellowhammernews.com/mystery-data-center-could-receive-30-year-tax-break-beside-sacred-selma-march-ground/",
+     "outlet": "Yellowhammer News",
+     "headline": "Mystery data center could receive 30-year tax break beside sacred Selma march ground",
+     "summary": "Mystery data center could receive 30-year tax break beside sacred Selma march ground",
+     "date": null,
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.selc.org/press-release/data-center-gets-massive-tax-break-in-surprise-vote-by-lowndes-commission/",
+     "outlet": "Southern Environmental Law Center",
+     "headline": null,
+     "summary": "1,500 MW requested from Alabama Power.",
+     "date": null,
+     "needs_headline": true
     }
    ],
    "last_updated": "2026-11-13"
@@ -2458,8 +2528,31 @@
    "announced_date": null,
    "regulatory_body": "Birmingham City Council",
    "description": "DC BLOX Birmingham Data Center Campus is a data center operating in Birmingham, Jefferson County, AL, developed by DC BLOX. The project represents 60 MW of planned capacity. Approvals run through the Birmingham City Council. Site is the former Ingalls Ironworks building; DC BLOX states it is the first multi-tenant data center in Alabama to hold Uptime Institute Tier III Certification of Constructed Facility.",
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2027-01-12",
+     "event": "Birmingham City Council public hearing scheduled on rezoning 211 and 433 Sixth Street South from general commercial to light manufacturing for a DC BLOX expansion of about 36,500 sq ft and 5 MW.",
+     "category": "Upcoming",
+     "url": null
+    }
+   ],
    "related_news": [
+    {
+     "url": "https://abc3340.com/news/local/dc-blox-birmingham-expansion-rezoning-hearing",
+     "outlet": "ABC 33/40",
+     "headline": null,
+     "summary": "Birmingham City Council to hold a Jan. 12 public hearing on rezoning for a DC BLOX expansion of about 36,500 sq ft and 5 MW.",
+     "date": "2026-11-25",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.wbrc.com/2026/04/10/zoning-clarification-allows-key-parts-ai-factory-project-move-forward-oxmoor-valley/",
+     "outlet": "WBRC Fox 6",
+     "headline": null,
+     "summary": "Reported by WBRC Fox 6.",
+     "date": "2026-04-10",
+     "needs_headline": true
+    },
     {
      "url": "https://www.dcblox.com/data-centers/birmingham/",
      "outlet": "DC BLOX",
@@ -2475,14 +2568,6 @@
      "summary": "PeeringDB facility record 7219 - DC BLOX BHM1, 433 6th St S, Birmingham AL 35233",
      "date": null,
      "needs_headline": false
-    },
-    {
-     "url": "https://www.wbrc.com/2026/04/10/zoning-clarification-allows-key-parts-ai-factory-project-move-forward-oxmoor-valley/",
-     "outlet": "WBRC Fox 6",
-     "headline": null,
-     "summary": "Reported by WBRC Fox 6.",
-     "date": "2026-04-10",
-     "needs_headline": true
     }
    ],
    "last_updated": null
@@ -3232,9 +3317,55 @@
      "event": "Prichard Planning Commission approved the site plan; Edged says construction begins soon and will take ~18 months. Building permit (July 30) stands; moratorium does not apply.",
      "category": "Approval / vote",
      "url": "https://mynbc15.com/news/local/prichard-data-center-gets-site-plan-approval-as-developer-addresses-community-concerns"
+    },
+    {
+     "date": "2026-11-23",
+     "event": "Prichard City Council extended the city's data center moratorium after residents raised concerns; Mayor Davis said Edged's ~$93M project holds a building permit but has not received a business license.",
+     "category": "Moratorium / local rules",
+     "url": "https://www.wkrg.com/mobile-county/prichard-extends-data-center-moratorium-after-residents-voice-concerns/"
     }
    ],
    "related_news": [
+    {
+     "url": "https://www.wkrg.com/mobile-county/prichard-extends-data-center-moratorium-after-residents-voice-concerns/",
+     "outlet": "WKRG",
+     "headline": "Prichard extends data center moratorium after residents voice concerns",
+     "summary": "Prichard extends its data center moratorium; Edged holds a building permit but no business license.",
+     "date": "2026-11-24",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.fox10tv.com/2026/09/30/stalled-prichard-data-center-back-lawyer-says/",
+     "outlet": "FOX10",
+     "headline": null,
+     "summary": "Permit issued July 30, 2026, days before a six-month moratorium.",
+     "date": "2026-09-30",
+     "needs_headline": true
+    },
+    {
+     "url": "https://mynbc15.com/news/local/prichard-data-center-gets-site-plan-approval-as-developer-addresses-community-concerns",
+     "outlet": "NBC 15",
+     "headline": null,
+     "summary": "Prichard Planning Commission approved the site plan; Edged says construction begins soon and will take ~18 months. Building permit (July 30) stands; moratorium does not apply.",
+     "date": "2026-09-29",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.fox10tv.com/2026/09/11/developer-proposed-data-center-threatens-prichard-with-litigation/",
+     "outlet": "FOX10",
+     "headline": null,
+     "summary": "Permit issued July 30, 2026, days before a six-month moratorium.",
+     "date": "2026-09-11",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.fox10tv.com/2026/06/01/proposed-data-center-prichard-draws-mixed-reactions/",
+     "outlet": "FOX10 News (WALA)",
+     "headline": "Proposed data center in Prichard draws mixed reactions (1 June 2026)",
+     "summary": "Proposed data center in Prichard draws mixed reactions (1 June 2026)",
+     "date": "2026-06-01",
+     "needs_headline": false
+    },
     {
      "url": "https://projectgatewayal.com/",
      "outlet": "Edged US",
@@ -3250,38 +3381,6 @@
      "summary": "$93M proposed data center to bring 20 jobs to Prichard",
      "date": null,
      "needs_headline": false
-    },
-    {
-     "url": "https://mynbc15.com/news/local/prichard-data-center-gets-site-plan-approval-as-developer-addresses-community-concerns",
-     "outlet": "NBC 15",
-     "headline": null,
-     "summary": "Prichard Planning Commission approved the site plan; Edged says construction begins soon and will take ~18 months. Building permit (July 30) stands; moratorium does not apply.",
-     "date": "2026-09-29",
-     "needs_headline": true
-    },
-    {
-     "url": "https://www.fox10tv.com/2026/06/01/proposed-data-center-prichard-draws-mixed-reactions/",
-     "outlet": "FOX10 News (WALA)",
-     "headline": "Proposed data center in Prichard draws mixed reactions (1 June 2026)",
-     "summary": "Proposed data center in Prichard draws mixed reactions (1 June 2026)",
-     "date": "2026-06-01",
-     "needs_headline": false
-    },
-    {
-     "url": "https://www.fox10tv.com/2026/09/30/stalled-prichard-data-center-back-lawyer-says/",
-     "outlet": "FOX10",
-     "headline": null,
-     "summary": "Permit issued July 30, 2026, days before a six-month moratorium.",
-     "date": "2026-09-30",
-     "needs_headline": true
-    },
-    {
-     "url": "https://www.fox10tv.com/2026/09/11/developer-proposed-data-center-threatens-prichard-with-litigation/",
-     "outlet": "FOX10",
-     "headline": null,
-     "summary": "Permit issued July 30, 2026, days before a six-month moratorium.",
-     "date": "2026-09-11",
-     "needs_headline": true
     },
     {
      "url": "https://mynbc15.com/news/local/prichard-questions-validity-of-permit-issued-before-data-center-moratorium",
@@ -4155,9 +4254,31 @@
      "event": "Meta expands campus to 1.3M sq ft with two additional buildings; total investment grows to $1.5B",
      "category": "Status: under construction",
      "url": null
+    },
+    {
+     "date": "2026-11-12",
+     "event": "Planning Commission held a public hearing on a fourth phase: two ~414,000 sq ft data halls, a 53,000 sq ft admin building and an 86,000 sq ft warehouse on the existing substation; residents asked to slow down over water and noise. City Council approval still needed.",
+     "category": "Approval / vote",
+     "url": "https://www.wsfa.com/2026/11/13/residents-raise-concerns-over-planned-expansion-montgomery-data-center/"
     }
    ],
    "related_news": [
+    {
+     "url": "https://www.wsfa.com/2026/11/13/residents-raise-concerns-over-planned-expansion-montgomery-data-center/",
+     "outlet": "WSFA 12",
+     "headline": "Residents raise concerns over planned expansion of Montgomery data center",
+     "summary": "Residents raise concerns at a Planning Commission hearing over a planned fourth-phase expansion of the Meta Montgomery data center.",
+     "date": "2026-11-13",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.alreporter.com/2025/09/24/meta-to-expand-montgomery-data-center-upping-local-investments-to-1-5-billion/",
+     "outlet": "Alabama Political Reporter",
+     "headline": "Meta to expand Montgomery data center, upping local investments to $1.5 billion",
+     "summary": "Meta to expand Montgomery data center, upping local investments to $1.5 billion",
+     "date": "2025-09-24",
+     "needs_headline": false
+    },
     {
      "url": "https://datacenters.atmeta.com/2025/09/montgomery-were-growing/",
      "outlet": "Meta Data Centers",
@@ -4175,12 +4296,12 @@
      "needs_headline": false
     },
     {
-     "url": "https://www.alreporter.com/2025/09/24/meta-to-expand-montgomery-data-center-upping-local-investments-to-1-5-billion/",
-     "outlet": "Alabama Political Reporter",
-     "headline": "Meta to expand Montgomery data center, upping local investments to $1.5 billion",
-     "summary": "Meta to expand Montgomery data center, upping local investments to $1.5 billion",
-     "date": "2025-09-24",
-     "needs_headline": false
+     "url": "https://www.madeinalabama.com/2024/05/meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/",
+     "outlet": "Made in Alabama",
+     "headline": null,
+     "summary": "State incentive disclosures (Jan. 2026) put Montgomery investment at $2.44B and state tax benefits at $82M.",
+     "date": "2024-05",
+     "needs_headline": true
     },
     {
      "url": "https://www.lagniappemobile.com/news/baldwin_county/meta-will-own-baldwin-solar-fields/article_6148e0d2-dae6-425a-8b66-b7b0f8fec4e3.amp.html",
@@ -4188,14 +4309,6 @@
      "headline": null,
      "summary": "State incentive disclosures (Jan. 2026) put Montgomery investment at $2.44B and state tax benefits at $82M.",
      "date": null,
-     "needs_headline": true
-    },
-    {
-     "url": "https://www.madeinalabama.com/2024/05/meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/",
-     "outlet": "Made in Alabama",
-     "headline": null,
-     "summary": "State incentive disclosures (Jan. 2026) put Montgomery investment at $2.44B and state tax benefits at $82M.",
-     "date": "2024-05",
      "needs_headline": true
     }
    ],
@@ -4408,6 +4521,12 @@
      "date": "2025-10",
      "event": "Microsoft's Atlanta Fairwater AI datacenter began operation in October 2025 — the second in the Fairwater family; two-story, no UPS/gensets",
      "category": "Status: operational",
+     "url": null
+    },
+    {
+     "date": "2026-11-18",
+     "event": "A note threatening a shooting was found on the campus; it was partly evacuated, then declared secure with no known ongoing threat.",
+     "category": "Incident",
      "url": null
     }
    ],
@@ -4688,6 +4807,12 @@
      "event": "Microsoft publicly confirmed the project via Microsoft Local blog; no site plan or building permits filed as of June 2 2026.",
      "category": "Status: permitted",
      "url": null
+    },
+    {
+     "date": "2026-11-01",
+     "event": "Microsoft submitted site plans to the Town of Tyrone, starting a technical review typically running 60+ days; Planning Commission must approve site, landscape and architectural plans at a public meeting.",
+     "category": "Land / permits",
+     "url": "https://www.tyronega.gov/datacenter"
     }
    ],
    "related_news": [
@@ -5096,7 +5221,7 @@
    "investment_usd": null,
    "announced_date": null,
    "regulatory_body": "Augusta Commission; Augusta Planning; Georgia DCA",
-   "description": "The Nixon Technology Center is a seven-building, 3.34 million-square-foot data center campus proposed by 3G Investments LLC on about 388 acres at 1538 and 1550 4-H Club Road and 3806 Mike Padgett Highway in south Augusta, next to Augusta Regional Airport. The land belongs to the Nixon Trusts, represented by the law firm Trotter Jones; 100 acres of the site were rezoned to heavy industrial in November 2025 for a rail-served warehouse. 3G filed for rezoning of the full tract (Z-26-18) and a special exception (SE-26-22) on Sept. 28, 2026, and Augusta submitted Development of Regional Impact #4853 to the state on Oct. 12, listing an estimated 600 MW peak load, a 2028-29 opening and a value reported at about $3 billion. It is the first project to be tested under Augusta’s data center ordinance, adopted 6-5 on Oct. 6, which limits large campuses to heavy industrial zoning with a special exception from the Augusta Commission. A Planning Commission hearing set for Nov. 2 was postponed at the applicant’s request to Monday, Dec. 7. The League of Women Voters of the CSRA has filed open-records requests about the applications, and city staff are compiling water information; the cooling technology has not been disclosed and no end user has been named.",
+   "description": "The Nixon Technology Center is a seven-building, 3.34 million-square-foot data center campus proposed by 3G Investments LLC on about 383 acres at 4-H Club Road and Mike Padgett Highway in south Augusta, beside Augusta Regional Airport, on land owned by the Nixon Trusts. State filings list a 600 MW peak load, a 2028–29 opening and a value reported at about $3 billion. 3G filed for rezoning from agricultural to heavy industrial (Z-26-18) and a special exception (SE-26-22) on Sept. 28, 2026, making it the first project tested under Augusta’s data center ordinance adopted Oct. 6. After a hearing originally set for Nov. 2 was postponed at the applicant’s request, the Augusta Planning Commission voted 6-4 on Nov. 23 to recommend denial; developer attorney Jim Trotter told the commission the project seeks no tax incentives and that Georgia Power requires large customers to pay their full cost of service. On Nov. 29 Mayor-elect Steven Kendrick asked the Augusta Commission to postpone its Dec. 1 vote until the city secures written protections on infrastructure costs, ratepayer impacts, a restoration bond, environmental monitoring and a community benefits agreement.",
    "timeline": [
     {
      "date": "2026-10",
@@ -5115,16 +5240,42 @@
      "event": "At the applicant’s request, the Augusta-Richmond County Planning Commission postponed the public hearing on the rezoning and special exception from Nov. 2 to Monday, Dec. 7.",
      "category": "Approval / vote",
      "url": "https://www.yahoo.com/news/articles/public-hearing-proposed-data-center-202926769.html"
+    },
+    {
+     "date": "2026-11-23",
+     "event": "Augusta Planning Commission voted 6-4 to recommend denying the rezoning (Z-26-18); developer attorney said the project seeks no tax incentives and Georgia Power requires large customers to pay full cost of service.",
+     "category": "Vote",
+     "url": "https://www.wfxg.com/community/planning-commission-recommends-denying-re-zoning-area-in-augusta-for-data-center/article_bb02bc13-b349-419c-9f6f-615f1e39f8d8.html"
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Mayor-elect Steven Kendrick asked the Augusta Commission to postpone the Dec. 1 vote and secure enforceable protections: infrastructure cost estimates, ratepayer safeguards, a restoration bond, monitoring and a community benefits agreement.",
+     "category": "Local action",
+     "url": "https://www.wrdw.com/2026/11/29/augusta-mayor-elect-asks-commission-delay-vote-proposed-technology-campus/"
+    },
+    {
+     "date": "2026-12-01",
+     "event": "Augusta Commission vote on the rezoning and special exception scheduled.",
+     "category": "Upcoming",
+     "url": null
     }
    ],
    "related_news": [
     {
-     "url": "https://lwvcsra1.substack.com/p/augustas-data-center-ordinance-faces",
-     "outlet": "League of Women Voters CSRA",
-     "headline": null,
-     "summary": "3G Investments applied Sept. 28, 2026, for rezoning and a special exception, after the city moratorium expired Sept. 19 and before the new ordinance passed Oct. 6.",
-     "date": null,
-     "needs_headline": true
+     "url": "https://www.wrdw.com/2026/11/29/augusta-mayor-elect-asks-commission-delay-vote-proposed-technology-campus/",
+     "outlet": "WRDW",
+     "headline": "Augusta mayor-elect asks commission to delay vote on proposed technology campus",
+     "summary": "Mayor-elect Kendrick asks the commission to delay the Dec. 1 vote and secure written protections on infrastructure costs and ratepayer impacts.",
+     "date": "2026-11-29",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wfxg.com/community/planning-commission-recommends-denying-re-zoning-area-in-augusta-for-data-center/article_bb02bc13-b349-419c-9f6f-615f1e39f8d8.html",
+     "outlet": "WFXG",
+     "headline": "Planning Commission recommends denying re-zoning area in Augusta for data center",
+     "summary": "Planning Commission votes 6-4 to recommend denying the Nixon Technology Center rezoning.",
+     "date": "2026-11-23",
+     "needs_headline": false
     },
     {
      "url": "https://www.yahoo.com/news/articles/public-hearing-proposed-data-center-202926769.html",
@@ -5135,12 +5286,12 @@
      "needs_headline": true
     },
     {
-     "url": "https://constructionreviewonline.com/application-filed-for-3-3-million-sq-ft-nixon-technology-data-center-campus-in-augusta/",
-     "outlet": "Construction Review Online",
-     "headline": "Application Filed for 3.3 Million Sq. Ft. Nixon Technology Data Center Campus in Augusta",
-     "summary": "Application Filed for 3.3 Million Sq. Ft. Nixon Technology Data Center Campus in Augusta",
-     "date": null,
-     "needs_headline": false
+     "url": "https://www.wrdw.com/2026/10/14/383-acre-data-center-campus-proposed-off-mike-padgett-highway/",
+     "outlet": "WRDW",
+     "headline": null,
+     "summary": "3G Investments applied Sept. 28, 2026, for rezoning and a special exception, after the city moratorium expired Sept. 19 and before the new ordinance passed Oct. 6.",
+     "date": "2026-10-14",
+     "needs_headline": true
     },
     {
      "url": "https://datacenterfeed.com/article/augusta-richmond-nixon-technology-center-data-center-dri-october-2026",
@@ -5149,6 +5300,22 @@
      "summary": "DRI #4853 filed (3.34M sq ft, ~388 acres, ~600 MW peak load, ~$3B, 2028-29 go-live); additional DRI form Oct. 19. Rezoning Z-26-18 and special exception SE-26-22 filed Sept. 28.",
      "date": "2026-10",
      "needs_headline": true
+    },
+    {
+     "url": "https://lwvcsra1.substack.com/p/augustas-data-center-ordinance-faces",
+     "outlet": "League of Women Voters CSRA",
+     "headline": null,
+     "summary": "3G Investments applied Sept. 28, 2026, for rezoning and a special exception, after the city moratorium expired Sept. 19 and before the new ordinance passed Oct. 6.",
+     "date": null,
+     "needs_headline": true
+    },
+    {
+     "url": "https://constructionreviewonline.com/application-filed-for-3-3-million-sq-ft-nixon-technology-data-center-campus-in-augusta/",
+     "outlet": "Construction Review Online",
+     "headline": "Application Filed for 3.3 Million Sq. Ft. Nixon Technology Data Center Campus in Augusta",
+     "summary": "Application Filed for 3.3 Million Sq. Ft. Nixon Technology Data Center Campus in Augusta",
+     "date": null,
+     "needs_headline": false
     },
     {
      "url": "https://www.datacenterdynamics.com/en/news/application-filed-for-33-million-sq-ft-data-center-campus-in-augusta-georgia/",
@@ -5164,14 +5331,6 @@
      "headline": null,
      "summary": "3G Investments applied Sept. 28, 2026, for rezoning and a special exception, after the city moratorium expired Sept. 19 and before the new ordinance passed Oct. 6.",
      "date": null,
-     "needs_headline": true
-    },
-    {
-     "url": "https://www.wrdw.com/2026/10/14/383-acre-data-center-campus-proposed-off-mike-padgett-highway/",
-     "outlet": "WRDW",
-     "headline": null,
-     "summary": "3G Investments applied Sept. 28, 2026, for rezoning and a special exception, after the city moratorium expired Sept. 19 and before the new ordinance passed Oct. 6.",
-     "date": "2026-10-14",
      "needs_headline": true
     }
    ],
@@ -5349,7 +5508,7 @@
    "investment_usd": 20000000000,
    "announced_date": "2026-07-22",
    "regulatory_body": "Effingham County Industrial Development Authority; Board of Commissioners; Georgia PSC",
-   "description": "Project Camellia is OpenAI’s planned hyperscale campus inside the Savannah Gateway Industrial Hub near Rincon, in Effingham County, announced in July 2026 and described as a roughly $20 billion investment. Filings show four data center buildings totaling about 4.4 million square feet on a 1,400-acre site, with Georgia Power contracted to deliver 3.2 GW between 2028 and 2032; OpenAI says it will pay the full cost of the electric infrastructure and can shed up to 1 GW of load during peak periods. The company has pledged an $80 million community fund, from which it announced the first $2 million for Atlas Park, a recreation area on a former sand mine, plus up to $71 million in Codex credits for Georgia college students. The Effingham County Industrial Development Authority approved a payment-in-lieu-of-taxes agreement on Aug. 31 after negotiating the deal under a nondisclosure agreement, which has become the central grievance of residents and the Protect Effingham Alliance. Two lawsuits are pending: three residents sued the county on Sept. 2 to void Ordinance 2026-352, which added data centers to industrial zoning, alleging required hearings were skipped; and on Sept. 21 the Southern Environmental Law Center and One Hundred Miles sued the IDA, which had listed the item on its agenda only as “Project Gateway,” and on Oct. 27 asked Judge Michael Muldrew to void the land-sale agreements without a trial. On Oct. 5 OpenAI’s affiliate Octans GA applied to the Army Corps of Engineers for a Clean Water Act permit to fill 72 acres of forested wetlands (application SAS-2026-00872); the company says its layout preserves 70 percent of the site’s wetlands and adds stormwater controls. Public comment closes Nov. 4, and One Hundred Miles is pressing for a public hearing. The state released the full Development of Regional Impact report on Oct. 14, and the county hired Charles Abbott Associates on Oct. 20 to oversee Phase 1 reviews.",
+   "description": "Project Camellia is OpenAI’s planned hyperscale campus inside the Savannah Gateway Industrial Hub near Rincon, in Effingham County, announced in July 2026 and described as a roughly $20 billion investment. Filings show four data center buildings totaling about 4.4 million square feet on a 1,400-acre site, with Georgia Power contracted to deliver 3.2 GW between 2028 and 2032; OpenAI says it will pay the full cost of the electric infrastructure and can shed up to 1 GW of load during peak periods. The company has pledged an $80 million community fund, from which it announced the first $2 million for Atlas Park, a recreation area on a former sand mine, plus up to $71 million in Codex credits for Georgia college students. The Effingham County Industrial Development Authority approved a payment-in-lieu-of-taxes agreement on Aug. 31 after negotiating the deal under a nondisclosure agreement, which has become the central grievance of residents and the Protect Effingham Alliance. Three lawsuits are pending. Three residents sued the county on Sept. 2 to void Ordinance 2026-352, which added data centers to industrial zoning without the required hearings. On Sept. 21 the Southern Environmental Law Center and One Hundred Miles sued the Industrial Development Authority under the open meetings and records laws; records released in that case on Nov. 12 showed OpenAI’s affiliate Octans GA paid $773.6 million for the land in July — more than twice the $350 million figure the authority had presented — with about $406 million going to or on behalf of Savannah Industrial Development LLC, the private developer that negotiated the sale, and the IDA and Octans moved to dismiss the same day. On Nov. 6 three residents filed an 11-count suit in State Court against OpenAI, Octans, the IDA, its CEO, the county manager and all six commissioners alleging fraud, conspiracy and violations of Georgia’s RICO Act. Meanwhile the commission unanimously approved the site plan on Nov. 17, now six buildings instead of four at the same square footage with a 300-foot buffer and a 20-foot berm, tabled a countywide moratorium on future projects until January, and introduced an amendment making data centers a conditional use. OpenAI’s Army Corps permit to fill 72 acres of wetlands remains open for comment through Dec. 3, and the company announced a demand-response pilot that can curtail up to 1,000 MW when the grid is strained. Construction is planned for early 2027.",
    "timeline": [
     {
      "date": "2026-07-22",
@@ -5380,9 +5539,85 @@
      "event": "In the SELC/One Hundred Miles suit against the IDA (Octans GA also named), plaintiffs moved for judgment without trial, asking Judge Michael Muldrew to void the land-sale and related agreements.",
      "category": "Legal",
      "url": "https://www.effinghamherald.net/data-centers/openai-data-center-plaintiffs-ask-judge-to-void-land-deal-effingham-county-georgia-superior-court-lawsuit-project-camellia/"
+    },
+    {
+     "date": "2026-11-03",
+     "event": "County commissioners tabled the site plan after questioning the applicant's preparedness.",
+     "category": "Approval / vote",
+     "url": "https://www.wsav.com/news/datacenters/effingham-county-commissioners-delay-approval-of-data-center-site-plan/"
+    },
+    {
+     "date": "2026-11-05",
+     "event": "OpenAI announced a 'Grid Protectors' demand-response pilot at Camellia; under its 3.2 GW, 25-year Georgia Power agreement up to 1,000 MW of demand can be curtailed when the grid is strained.",
+     "category": "Developer response",
+     "url": null
+    },
+    {
+     "date": "2026-11-06",
+     "event": "Three residents filed an 11-count suit in Effingham County State Court against OpenAI, Octans GA, the IDA, its CEO, the county manager and all six commissioners, alleging fraud, conspiracy and violations of Georgia RICO in the Aug. 4 adoption of Ordinance 2026-352; the third Camellia lawsuit.",
+     "category": "Legal",
+     "url": "https://www.wtoc.com/2026/11/09/effingham-county-residents-sue-openai-county-officials-over-project-camellia-data-center/"
+    },
+    {
+     "date": "2026-11-12",
+     "event": "IDA records show Octans GA paid $773.6 million for ~1,440 acres in July, more than twice the ~$350 million presented in August; ~$406 million went to or on behalf of Savannah Industrial Development LLC. The IDA and Octans moved to dismiss the open-meetings suit.",
+     "category": "Deal / financing",
+     "url": "https://www.effinghamherald.net/data-centers/openai-paid-7736-million-for-effingham-county-land-records-show-ida-data-center-one-hundred-miles-lawsuit/"
+    },
+    {
+     "date": "2026-11-17",
+     "event": "Commissioners unanimously approved the ~1,400-acre site plan (six buildings, 300-ft buffer, 20-ft berm), voted 4-1 to table a countywide moratorium until January, and held first reading of an amendment making data centers a conditional use.",
+     "category": "Approval / vote",
+     "url": "https://www.effinghamherald.net/data-centers/effingham-approves-openai-site-plan-tables-moratorium-project-camellia-data-center-georgia/"
+    },
+    {
+     "date": "2026-12-03",
+     "event": "Army Corps of Engineers comment period closes on Section 404 permit to fill 72 acres of wetlands; county vote on conditional-use zoning amendment.",
+     "category": "Upcoming",
+     "url": null
     }
    ],
    "related_news": [
+    {
+     "url": "https://www.effinghamherald.net/data-centers/effingham-approves-openai-site-plan-tables-moratorium-project-camellia-data-center-georgia/",
+     "outlet": "Effingham Herald",
+     "headline": "Effingham Approves OpenAI Site Plan, Tables Moratorium",
+     "summary": "Effingham approves the OpenAI site plan unanimously, tables a countywide moratorium until January.",
+     "date": "2026-11-18",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wsav.com/news/local-news/commissioners-move-forward-with-openai-data-center/",
+     "outlet": "WSAV",
+     "headline": "Commissioners move forward with OpenAI data center",
+     "summary": "Commissioners move forward with the OpenAI data center, approving the site plan.",
+     "date": "2026-11-18",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.effinghamherald.net/data-centers/openai-paid-7736-million-for-effingham-county-land-records-show-ida-data-center-one-hundred-miles-lawsuit/",
+     "outlet": "Effingham Herald",
+     "headline": "OpenAI Paid $773.6 Million for Effingham County Land, Records Show",
+     "summary": "Records show OpenAI paid $773.6 million for the Effingham land — more than twice the $350 million figure the IDA had presented.",
+     "date": "2026-11-16",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wtoc.com/2026/11/09/effingham-county-residents-sue-openai-county-officials-over-project-camellia-data-center/",
+     "outlet": "WTOC",
+     "headline": "Effingham County residents file damages lawsuit against OpenAI, county officials over Project Camellia",
+     "summary": "Three residents file an 11-count damages suit against OpenAI and county officials over Project Camellia.",
+     "date": "2026-11-09",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wsav.com/news/datacenters/effingham-county-commissioners-delay-approval-of-data-center-site-plan/",
+     "outlet": "WSAV",
+     "headline": "Effingham County commissioners delay approval of data center site plan",
+     "summary": "Effingham County commissioners delay approval of the data center site plan.",
+     "date": "2026-11-04",
+     "needs_headline": false
+    },
     {
      "url": "https://www.effinghamherald.net/data-centers/openai-data-center-plaintiffs-ask-judge-to-void-land-deal-effingham-county-georgia-superior-court-lawsuit-project-camellia/",
      "outlet": "Effingham Herald",
@@ -5390,14 +5625,6 @@
      "summary": "In the SELC/One Hundred Miles suit against the IDA (Octans GA also named), plaintiffs moved for judgment without trial, asking Judge Michael Muldrew to void the land-sale and related agreements.",
      "date": "2026-10-27",
      "needs_headline": true
-    },
-    {
-     "url": "https://www.wtoc.com/2026/09/16/state-reveals-full-dri-report-openais-data-center-project/",
-     "outlet": "WTOC-TV",
-     "headline": "State reveals full DRI report on OpenAI's Effingham County data center project",
-     "summary": "State reveals full DRI report on OpenAI's Effingham County data center project",
-     "date": "2026-09-16",
-     "needs_headline": false
     },
     {
      "url": "https://thecurrentga.org/2026/10/27/openai-data-center-would-fill-72-acres-of-wetlands/",
@@ -5408,19 +5635,11 @@
      "needs_headline": true
     },
     {
-     "url": "https://www.effinghamcounty.org/902/Project-Camellia-OpenAI-Data-Center",
-     "outlet": "Effingham County, Georgia",
-     "headline": "Project Camellia (OpenAI Data Center) — official county project page",
-     "summary": "Project Camellia (OpenAI Data Center) — official county project page",
-     "date": null,
-     "needs_headline": false
-    },
-    {
-     "url": "https://thecurrentga.org/2026/07/22/20-billion-openai-data-center-to-open-in-effingham-county/",
-     "outlet": "The Current",
-     "headline": "$20 billion OpenAI data center to open in Effingham County",
-     "summary": "$20 billion OpenAI data center to open in Effingham County",
-     "date": "2026-07-22",
+     "url": "https://www.wtoc.com/2026/09/16/state-reveals-full-dri-report-openais-data-center-project/",
+     "outlet": "WTOC-TV",
+     "headline": "State reveals full DRI report on OpenAI's Effingham County data center project",
+     "summary": "State reveals full DRI report on OpenAI's Effingham County data center project",
+     "date": "2026-09-16",
      "needs_headline": false
     },
     {
@@ -5445,6 +5664,22 @@
      "headline": "As Effingham County data center plan advances, next step is state evaluation process",
      "summary": "As Effingham County data center plan advances, next step is state evaluation process",
      "date": "2026-07-25",
+     "needs_headline": false
+    },
+    {
+     "url": "https://thecurrentga.org/2026/07/22/20-billion-openai-data-center-to-open-in-effingham-county/",
+     "outlet": "The Current",
+     "headline": "$20 billion OpenAI data center to open in Effingham County",
+     "summary": "$20 billion OpenAI data center to open in Effingham County",
+     "date": "2026-07-22",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.effinghamcounty.org/902/Project-Camellia-OpenAI-Data-Center",
+     "outlet": "Effingham County, Georgia",
+     "headline": "Project Camellia (OpenAI Data Center) — official county project page",
+     "summary": "Project Camellia (OpenAI Data Center) — official county project page",
+     "date": null,
      "needs_headline": false
     },
     {
@@ -5496,16 +5731,66 @@
    "investment_usd": 150000000,
    "announced_date": null,
    "regulatory_body": "Fairfield City Council",
-   "description": "Patmos, a Kansas City-based colocation operator, proposes a technology campus on the former Walmart site in Fairfield, in Jefferson County west of Birmingham. The city hosted a town hall in July 2026 at which the mayor described the proposal as a colocation data center, and the council adopted a temporary ban on new data centers the same month while leaving the Patmos proposal under consideration. In October the fight shifted to financing: the council tabled a C-PACE commercial financing program on Oct. 19 after residents chanting “no data centers” packed City Hall, worried that as much as $150 million in financing could be tied to the project. Mayor Herman Carnes says C-PACE is a financing option for eligible businesses, not city debt, and that no city funds would be used. A work session is planned, and the project’s status remains unresolved.",
+   "description": "Patmos, a Kansas City-based operator that retrofits existing buildings into data centers, is converting the former Walmart Supercenter off Aaron Aronov Drive in Fairfield, in Jefferson County west of Birmingham, into the Patmos Fairfield Technology Campus. Patmos Fairfield LLC bought the roughly 16-acre property for $32 million in November 2026, and the company announced on Nov. 13 that the campus will open at 20 MW with utility capacity for up to 50 MW, employ about 50 people and begin operations in May 2027; representatives put the first phase at about $150 million at a summer town hall. CEO John Johnson has said the company does not build on farmland, and Patmos says it will pay the full cost of its Alabama Power service under the state’s new large-load law. The project was proposed in July 2026, when the city also adopted a temporary ban on new data centers that does not apply to it; hundreds attended an Aug. 12 town hall, and in October residents protested a C-PACE financing program the council then tabled. Mayor Herman Carnes Jr. welcomed the purchase, saying “Fairfield is open for business.”",
    "timeline": [
     {
      "date": "2026-10-19",
      "event": "Council tabled a C-PACE financing program amid protests (~$150M could apply to the project); mayor says C-PACE is not city debt. Work session planned.",
      "category": "Approval / vote",
      "url": "https://www.wvtm13.com/article/alabama-data-center-controversy-patmos-fairfield/74191557"
+    },
+    {
+     "date": "2026-11-11",
+     "event": "Patmos Fairfield LLC bought about 16 acres including the former Walmart Supercenter off Aaron Aronov Drive for $32 million.",
+     "category": "Deal / financing",
+     "url": "https://www.wbrc.com/2026/11/11/ai-infrastructure-company-buys-property-fairfield-after-announcing-data-center-plans/"
+    },
+    {
+     "date": "2026-11-12",
+     "event": "Residents reacted to the $32 million purchase; some who had protested C-PACE financing said the sale leaves them with fewer options.",
+     "category": "Community",
+     "url": "https://www.wvtm13.com/article/fairfield-property-purchase-data-center-project/74405386"
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Patmos announced conversion into the Patmos Fairfield Technology Campus, opening at 20 MW with utility capacity for up to 50 MW, about 50 jobs, initial operations May 2027.",
+     "category": "Developer announcement",
+     "url": "https://yellowhammernews.com/former-fairfield-walmart-to-reopen-as-data-center-campus-in-2027/"
     }
    ],
    "related_news": [
+    {
+     "url": "https://yellowhammernews.com/former-fairfield-walmart-to-reopen-as-data-center-campus-in-2027/",
+     "outlet": "Yellowhammer News",
+     "headline": "Former Fairfield Walmart to reopen as data center campus in 2027",
+     "summary": "Former Fairfield Walmart to reopen as a data center campus in 2027; Patmos says it will pay full cost of Alabama Power service.",
+     "date": "2026-11-16",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.financialcontent.com/article/bizwire-2026-11-13-patmos-announces-plans-to-transform-former-fairfield-walmart-into-new-technology-campus",
+     "outlet": "Patmos (Business Wire)",
+     "headline": "Patmos Announces Plans to Transform Former Fairfield Walmart Into New Technology Campus",
+     "summary": "Company release: Patmos announces plans to transform the former Fairfield Walmart into the Patmos Fairfield Technology Campus.",
+     "date": "2026-11-13",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wvtm13.com/article/fairfield-property-purchase-data-center-project/74405386",
+     "outlet": "WVTM 13",
+     "headline": "Fairfield residents react to $32 million property purchase tied to data center project",
+     "summary": "Fairfield residents react to $32 million property purchase tied to the data center project.",
+     "date": "2026-11-12",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wbrc.com/2026/11/11/ai-infrastructure-company-buys-property-fairfield-after-announcing-data-center-plans/",
+     "outlet": "WBRC Fox 6",
+     "headline": "AI infrastructure company buys property in Fairfield after announcing data center plans",
+     "summary": "Patmos buys the former Walmart Supercenter property in Fairfield for $32 million.",
+     "date": "2026-11-11",
+     "needs_headline": false
+    },
     {
      "url": "https://www.wvtm13.com/article/alabama-data-center-controversy-patmos-fairfield/74191557",
      "outlet": "WVTM 13",
@@ -6039,7 +6324,7 @@
    "lat": 33.3807,
    "lon": -84.7974,
    "location_approximate": true,
-   "developer": "Prologis",
+   "developer": "Atlas Development LLC (Buford; rezoning applicant) with Prologis",
    "facility_type": "data_center",
    "stage": "Approved, Not Built",
    "map_phase": "Approved",
@@ -6047,7 +6332,7 @@
    "investment_usd": 17000000000,
    "announced_date": "2026-04",
    "regulatory_body": "Coweta County Board of Commissioners",
-   "description": "Project Sail is a Prologis data center campus approved on about 831 acres along Highway 16 near Newnan, in Coweta County, described as a roughly $17 billion investment at full build-out. The Coweta County Board of Commissioners approved the rezoning on April 7, 2026 after a yearlong moratorium and a new county data center ordinance. Opposition did not end with the vote: Citizens for Rural Coweta gathered more than 14,000 signatures on a home rule petition, filed Oct. 16, that seeks a special election to reverse the rezoning and amend the zoning code to prohibit data centers. The petition needs the signatures of 10 percent of registered voters and would be the first use of Georgia’s home rule provision against a data center. The project is approved but construction has not begun.",
+   "description": "Project Sail is a nine-building data center campus of up to 4.3 million square feet on about 831 acres along Highway 16 near Newnan, in Coweta County, described as a roughly $17 billion investment. Atlas Development LLC of Buford filed the rezoning for Prologis, and the Coweta County Board of Commissioners approved it 3-2 on April 7, 2026 after a yearlong moratorium and a new county data center ordinance. Citizens for Rural Coweta then gathered signatures under the home rule provision of the Georgia Constitution, and on Nov. 23 Probate Judge Carrie Markham validated the petition — 11,065 verified signatures against the 10,971 required — dismissed Atlas’s objection, and set a special election for Jan. 12, 2027. Voters will decide whether to repeal the rezoning (REZONE 24-019) and whether to amend the county code to prohibit data centers, data center campuses and cryptocurrency mining in every zoning district. It is the first use of a home rule petition against a data center in Georgia, and county officials say they expect legal challenges. Construction has not begun.",
    "timeline": [
     {
      "date": "2025-05",
@@ -6072,9 +6357,37 @@
      "event": "Citizens for Rural Coweta filed a home rule petition with 14,000+ signatures seeking a special election to reverse the April 7 rezoning and ban data centers via the zoning code.",
      "category": "Legal",
      "url": "https://www.yahoo.com/news/politics/articles/thousands-georgia-voters-push-first-031144395.html"
+    },
+    {
+     "date": "2026-11-23",
+     "event": "Probate Judge Markham validated the home rule petition (11,065 signatures vs. 10,971 required), dismissed Atlas Development's objection, and set a special election for Jan. 12, 2027 on repealing the rezoning and banning data centers countywide.",
+     "category": "Legal",
+     "url": "https://www.atlantanewsfirst.com/2026/11/26/coweta-county-voters-decide-jan-12-17-billion-data-center-project/"
+    },
+    {
+     "date": "2027-01-12",
+     "event": "Special election on repeal of REZONE 24-019 and countywide ban on data centers and cryptocurrency mining.",
+     "category": "Upcoming",
+     "url": null
     }
    ],
    "related_news": [
+    {
+     "url": "https://www.atlantanewsfirst.com/2026/11/26/coweta-county-voters-decide-jan-12-17-billion-data-center-project/",
+     "outlet": "Atlanta News First",
+     "headline": "Coweta County voters to decide Jan. 12 on $17 billion data center project",
+     "summary": "Probate judge validates petition and sets Jan. 12 special election on the $17 billion data center project.",
+     "date": "2026-11-25",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wsbtv.com/news/local/coweta-county/judge-allows-voters-decide-fate-17-billion-data-center-metro-atlanta-county/BQWVJUPJX5EFHO4JQRPWNUQFMQ/",
+     "outlet": "WSB-TV",
+     "headline": "Voters will decide fate of Project Sail in Coweta County",
+     "summary": "Voters will decide the fate of the $17 billion Project Sail in Coweta County.",
+     "date": "2026-11-24",
+     "needs_headline": false
+    },
     {
      "url": "https://www.yahoo.com/news/politics/articles/thousands-georgia-voters-push-first-031144395.html",
      "outlet": "Yahoo News (syndicated)",
@@ -6084,35 +6397,11 @@
      "needs_headline": true
     },
     {
-     "url": "https://propmodo.com/?p=179099",
-     "outlet": "Propmodo",
-     "headline": "Coweta County approves Project Sail rezoning (Prologis)",
-     "summary": "Coweta County approves Project Sail rezoning (Prologis)",
-     "date": null,
-     "needs_headline": false
-    },
-    {
-     "url": "https://www.ajc.com/business/2026/04/coweta-votes-to-turn-this-800-acre-forest-into-17b-data-center-campus/",
-     "outlet": "Atlanta Journal-Constitution",
-     "headline": "$17B Project Sail data center project approved south of Atlanta",
-     "summary": "$17B Project Sail data center project approved south of Atlanta",
-     "date": "2026-04",
-     "needs_headline": false
-    },
-    {
      "url": "https://thecitizen.com/2026/05/11/coweta-residents-sue-to-block-project-sail-data-center/",
      "outlet": "The Citizen",
      "headline": "Coweta Residents Sue to Block Project Sail Data Center",
      "summary": "Coweta Residents Sue to Block Project Sail Data Center",
      "date": "2026-05-11",
-     "needs_headline": false
-    },
-    {
-     "url": "https://www.cowetaprojectsail.com/coweta-lp/",
-     "outlet": "Prologis / Atlas Development",
-     "headline": "Project Sail — developer project overview",
-     "summary": "Project Sail — developer project overview",
-     "date": null,
      "needs_headline": false
     },
     {
@@ -6124,19 +6413,43 @@
      "needs_headline": true
     },
     {
-     "url": "https://nearbydatacenters.org/projects/ga-coweta-project-sail",
-     "outlet": "Nearbydatacenters",
-     "headline": null,
-     "summary": "Rezoning application was filed by Atlas Development; vote was April 7, 2026.",
-     "date": null,
-     "needs_headline": true
-    },
-    {
      "url": "https://www.atlantanewsfirst.com/2026/04/08/coweta-county-commissioners-approve-rezoning-massive-data-center/",
      "outlet": "Atlanta News First",
      "headline": null,
      "summary": "Rezoning application was filed by Atlas Development; vote was April 7, 2026.",
      "date": "2026-04-08",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.ajc.com/business/2026/04/coweta-votes-to-turn-this-800-acre-forest-into-17b-data-center-campus/",
+     "outlet": "Atlanta Journal-Constitution",
+     "headline": "$17B Project Sail data center project approved south of Atlanta",
+     "summary": "$17B Project Sail data center project approved south of Atlanta",
+     "date": "2026-04",
+     "needs_headline": false
+    },
+    {
+     "url": "https://propmodo.com/?p=179099",
+     "outlet": "Propmodo",
+     "headline": "Coweta County approves Project Sail rezoning (Prologis)",
+     "summary": "Coweta County approves Project Sail rezoning (Prologis)",
+     "date": null,
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.cowetaprojectsail.com/coweta-lp/",
+     "outlet": "Prologis / Atlas Development",
+     "headline": "Project Sail — developer project overview",
+     "summary": "Project Sail — developer project overview",
+     "date": null,
+     "needs_headline": false
+    },
+    {
+     "url": "https://nearbydatacenters.org/projects/ga-coweta-project-sail",
+     "outlet": "Nearbydatacenters",
+     "headline": null,
+     "summary": "Rezoning application was filed by Atlas Development; vote was April 7, 2026.",
+     "date": null,
      "needs_headline": true
     }
    ],
@@ -6411,12 +6724,6 @@
      "url": "https://abc3340.com/news/local/qts-data-center-bessemer-mayor-letter-sent-response-follow-up"
     },
     {
-     "date": "2026-10-27",
-     "event": "QTS: $14B investment, more than $1B in tax revenue over 20 years (projection), ~5,000 construction jobs at peak, 330-350 permanent jobs, 5-7 year phased buildout; receiving no local, county or state incentives or abatements; seeking a community benefits agreement with the mayor.",
-     "category": "Developer response",
-     "url": "https://abc3340.com/news/abc-3340-news-iteam/next-for-bessemer-qts-eyes-5-7-year-buildout-talks-on-economic-benefits-data-center-development-jefferson-county-continuing-coverage-follow-up-tax-revenue-investment-questions-construction-employment"
-    },
-    {
      "date": "2026-10-20",
      "event": "Mayor Louise Alexander said the city sent QTS a cease letter and that “everything should be at a halt” until the city meets with the developer; neighbors in Rock Mountain Lake described blasting from the site as extremely loud. QTS said site development is underway under permits approved by the City of Bessemer and asked to postpone the Oct. 23 meeting.",
      "category": "Local action",
@@ -6427,9 +6734,51 @@
      "event": "QTS declined the city’s request to pause clearing, grading and excavation, disputed talk of an expansion, and said homes it buys near the site will stay residential and may house project workers.",
      "category": "Developer response",
      "url": "https://www.wvtm13.com/article/bessemer-data-center-dispute-qts-mayor-meeting/74208281"
+    },
+    {
+     "date": "2026-10-27",
+     "event": "QTS: $14B investment, more than $1B in tax revenue over 20 years (projection), ~5,000 construction jobs at peak, 330-350 permanent jobs, 5-7 year phased buildout; receiving no local, county or state incentives or abatements; seeking a community benefits agreement with the mayor.",
+     "category": "Developer response",
+     "url": "https://abc3340.com/news/abc-3340-news-iteam/next-for-bessemer-qts-eyes-5-7-year-buildout-talks-on-economic-benefits-data-center-development-jefferson-county-continuing-coverage-follow-up-tax-revenue-investment-questions-construction-employment"
+    },
+    {
+     "date": "2026-11-12",
+     "event": "Alabama Rivers Alliance, Center for Biological Diversity and Black Warrior Riverkeeper sent USFWS a 60-day notice of intent to sue over its failure to act on their petition to list the Birmingham darter as endangered; a suit can be filed after about Jan. 11, 2027.",
+     "category": "Legal",
+     "url": "https://biologicaldiversity.org/w/news/press-releases/lawsuit-launched-to-protect-rare-birmingham-darters-2026-11-12/"
+    },
+    {
+     "date": "2026-11-18",
+     "event": "Land clearing under way with controlled rock excavation; contractor applied for a synthetic minor source air permit from Jefferson County Department of Health covering dust from crushing and truck traffic, public comment through Nov. 23.",
+     "category": "Construction",
+     "url": "https://abc3340.com/news/local/a-closer-look-at-qts-its-failed-virginia-project-and-the-latest-in-bessemer"
     }
    ],
    "related_news": [
+    {
+     "url": "https://abc3340.com/news/local/a-closer-look-at-qts-its-failed-virginia-project-and-the-latest-in-bessemer",
+     "outlet": "ABC 33/40",
+     "headline": "A closer look at QTS, its failed Virginia project and the latest in Bessemer",
+     "summary": "Land clearing and rock excavation under way at the QTS Bessemer site; air permit application filed for dust from rock crushing.",
+     "date": "2026-11-18",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wsfa.com/2026/11/15/conservation-groups-threaten-lawsuit-over-protections-birmingham-darter/",
+     "outlet": "WSFA 12",
+     "headline": "Conservation groups threaten lawsuit over protections for Birmingham Darter",
+     "summary": "Conservation groups threaten federal lawsuit over protections for the Birmingham darter, citing the Bessemer data center site.",
+     "date": "2026-11-15",
+     "needs_headline": false
+    },
+    {
+     "url": "https://biologicaldiversity.org/w/news/press-releases/lawsuit-launched-to-protect-rare-birmingham-darters-2026-11-12/",
+     "outlet": "Center for Biological Diversity",
+     "headline": "Lawsuit Launched to Protect Rare Birmingham Darters",
+     "summary": "Conservation groups give 60-day notice of intent to sue USFWS over failure to protect the Birmingham darter, one population of which lives downstream of the QTS site.",
+     "date": "2026-11-12",
+     "needs_headline": false
+    },
     {
      "url": "https://abc3340.com/news/abc-3340-news-iteam/next-for-bessemer-qts-eyes-5-7-year-buildout-talks-on-economic-benefits-data-center-development-jefferson-county-continuing-coverage-follow-up-tax-revenue-investment-questions-construction-employment",
      "outlet": "ABC 33/40",
@@ -6479,6 +6828,30 @@
      "needs_headline": false
     },
     {
+     "url": "https://www.wbrc.com/2026/04/22/this-project-feels-like-an-invasion-bessemer-council-approves-major-data-center-rezoning-amid-community-divide/",
+     "outlet": "WBRC Fox 6",
+     "headline": null,
+     "summary": "A rezoning lawsuit was later dropped.",
+     "date": "2026-04-22",
+     "needs_headline": true
+    },
+    {
+     "url": "https://abc3340.com/news/local/alabama-bessemer-approves-rezoning-of-914-acres-for-project-marvel-data-center-april-2026",
+     "outlet": "ABC 33/40",
+     "headline": "Bessemer approves rezoning of 914 acres for Project Marvel data center",
+     "summary": "Bessemer approves rezoning of 914 acres for Project Marvel data center",
+     "date": "2026-04",
+     "needs_headline": false
+    },
+    {
+     "url": "https://communitysentinel.media/2026/02/18/bessemer-residents-are-speaking-out-against-ai-data-center-development/",
+     "outlet": "Community Sentinel",
+     "headline": "Bessemer Residents Are Speaking Out Against AI Data Center Development",
+     "summary": "Bessemer Residents Are Speaking Out Against AI Data Center Development",
+     "date": "2026-02-18",
+     "needs_headline": false
+    },
+    {
      "url": "https://www.wbrc.com/2025/11/19/bessemer-city-council-approves-149-billion-data-center-project-despite-transparency-concerns/",
      "outlet": "WBRC Fox 6",
      "headline": "Bessemer City Council approves data center project despite transparency concerns (November 2025)",
@@ -6503,14 +6876,6 @@
      "needs_headline": false
     },
     {
-     "url": "https://abc3340.com/news/local/alabama-bessemer-approves-rezoning-of-914-acres-for-project-marvel-data-center-april-2026",
-     "outlet": "ABC 33/40",
-     "headline": "Bessemer approves rezoning of 914 acres for Project Marvel data center",
-     "summary": "Bessemer approves rezoning of 914 acres for Project Marvel data center",
-     "date": "2026-04",
-     "needs_headline": false
-    },
-    {
      "url": "https://www.datacenterdynamics.com/en/news/alabamas-planned-14bn-project-marvel-data-center-could-double-in-size/",
      "outlet": "Data Center Dynamics",
      "headline": "Alabama's planned $14bn Project Marvel data center could double in size",
@@ -6525,22 +6890,6 @@
      "summary": "How Will Project Marvel Affect Bessemer And Surrounding Areas?",
      "date": null,
      "needs_headline": false
-    },
-    {
-     "url": "https://communitysentinel.media/2026/02/18/bessemer-residents-are-speaking-out-against-ai-data-center-development/",
-     "outlet": "Community Sentinel",
-     "headline": "Bessemer Residents Are Speaking Out Against AI Data Center Development",
-     "summary": "Bessemer Residents Are Speaking Out Against AI Data Center Development",
-     "date": "2026-02-18",
-     "needs_headline": false
-    },
-    {
-     "url": "https://www.wbrc.com/2026/04/22/this-project-feels-like-an-invasion-bessemer-council-approves-major-data-center-rezoning-amid-community-divide/",
-     "outlet": "WBRC Fox 6",
-     "headline": null,
-     "summary": "A rezoning lawsuit was later dropped.",
-     "date": "2026-04-22",
-     "needs_headline": true
     },
     {
      "url": "https://www.datacenterdynamics.com/en/news/qts-plans-data-center-campus-outside-milan-italy/",
@@ -7984,8 +8333,8 @@
    "location_approximate": true,
    "developer": "Thor Equities",
    "facility_type": "data_center",
-   "stage": "Proposed",
-   "map_phase": "Proposed",
+   "stage": "Approved, Not Built",
+   "map_phase": "Approved",
    "capacity_mw": 150,
    "investment_usd": 1000000000,
    "announced_date": null,
@@ -7997,9 +8346,23 @@
      "event": "Development of Regional Impact filed with the Georgia Department of Community Affairs; Thor Equities will ask Bartow County to rezone 559 acres. Completion targeted for 2030.",
      "category": "Status: proposed",
      "url": null
+    },
+    {
+     "date": "2026-11-02",
+     "event": "Kingston city officials approved a special use permit for Thor Equities' 350,000-sq-ft data center on 560 acres; Thor expects at least $2 million/year in taxes and fees and 50+ jobs.",
+     "category": "Approval / vote",
+     "url": "https://www.fox5atlanta.com/news/kingston-data-center-city-leaders-approve-special-use-permit"
     }
    ],
    "related_news": [
+    {
+     "url": "https://www.fox5atlanta.com/news/kingston-data-center-city-leaders-approve-special-use-permit",
+     "outlet": "FOX 5 Atlanta",
+     "headline": "Kingston data center: City leaders approve special use permit",
+     "summary": "Kingston approves a special use permit for Thor Equities' 350,000-sq-ft data center.",
+     "date": "2026-11-02",
+     "needs_headline": false
+    },
     {
      "url": "https://www.newslinelocal.com/2026/09/08/another-large-data-center-proposed-in-georgia/",
      "outlet": "Newslinelocal",
@@ -8492,8 +8855,31 @@
    "announced_date": null,
    "regulatory_body": "Columbia County Board of Commissioners; Development Authority of Columbia County",
    "description": "White Oak Technology Park is a data center approved but not yet built in Appling, Columbia County, GA, developed by Trammell Crow Company. The project represents a planned investment of $11.6 billion. Approvals run through the Columbia County Board of Commissioners; Development Authority of Columbia County. Zoning rezoned to S-1 (Feb 2026), the first of several required approval steps. Described as a mixed-use tech park (data centers, R&D, cybersecurity), not AI-branded. A second, separate 'Pumpkin Technology Campus' was approved at the same Feb 2026 hearing in nearby Harlem, Columbia County GA - as of October 2026, it is tracked as its own record, which lists Cloverleaf Infrastructure as operator. commissioners unanimously rezoned the site to Data Center district Feb. 3, 2026 (noise cap lowered to 65 dB). Land sold to Kinetic Infrastructure Solutions for $475M in Dec. 2025; Google named sole operator July 24, 2026. Economic Development Authority approved a $17B+ MOU with Kinetic in Aug. 2026 covering White Oak and a proposed site near Pumpkin Center.",
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "event": "Google plans an announcement in Columbia County with senior executives and state/local officials on energy infrastructure, electricity affordability and local economic opportunity.",
+     "category": "Upcoming",
+     "url": "https://www.wrdw.com/2026/11/30/columbia-county-leaders-revisit-data-center-rules-google-plans-big-announcement/"
+    }
+   ],
    "related_news": [
+    {
+     "url": "https://www.wrdw.com/2026/11/30/columbia-county-leaders-revisit-data-center-rules-google-plans-big-announcement/",
+     "outlet": "WRDW",
+     "headline": "Columbia County leaders to revisit data center rules as Google plans big announcement",
+     "summary": "Columbia County leaders revisit data center rules as Google plans a Dec. 2 announcement.",
+     "date": "2026-11-30",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wrdw.com/2026/08/26/columbia-county-advances-17-billion-data-center-deal/",
+     "outlet": "WRDW",
+     "headline": null,
+     "summary": "commissioners unanimously rezoned the site to Data Center district Feb. 3, 2026 (noise cap lowered to 65 dB).",
+     "date": "2026-08-26",
+     "needs_headline": true
+    },
     {
      "url": "https://www.wrdw.com/2026/02/26/citizen-files-lawsuits-over-columbia-county-data-centers/",
      "outlet": "WRDW",
@@ -8524,14 +8910,6 @@
      "headline": null,
      "summary": "commissioners unanimously rezoned the site to Data Center district Feb. 3, 2026 (noise cap lowered to 65 dB).",
      "date": null,
-     "needs_headline": true
-    },
-    {
-     "url": "https://www.wrdw.com/2026/08/26/columbia-county-advances-17-billion-data-center-deal/",
-     "outlet": "WRDW",
-     "headline": null,
-     "summary": "commissioners unanimously rezoned the site to Data Center district Feb. 3, 2026 (noise cap lowered to 65 dB).",
-     "date": "2026-08-26",
      "needs_headline": true
     }
    ],
@@ -9639,8 +10017,23 @@
    "announced_date": null,
    "regulatory_body": "City of Prichard",
    "description": "City of Prichard adopted a six-month moratorium on new data center development on Aug. 4, 2026. Approved Aug. 4, 2026; officials say it does not cover Edged project.",
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-11-23",
+     "event": "City Council extended the data center moratorium after residents raised concerns; Mayor Davis said Edged's ~$93M project holds a building permit but no business license.",
+     "category": "Moratorium / local rules",
+     "url": "https://www.wkrg.com/mobile-county/prichard-extends-data-center-moratorium-after-residents-voice-concerns/"
+    }
+   ],
    "related_news": [
+    {
+     "url": "https://www.wkrg.com/mobile-county/prichard-extends-data-center-moratorium-after-residents-voice-concerns/",
+     "outlet": "WKRG",
+     "headline": "Prichard extends data center moratorium after residents voice concerns",
+     "summary": "Prichard extends its data center moratorium; Edged holds a building permit but no business license.",
+     "date": "2026-11-24",
+     "needs_headline": false
+    },
     {
      "url": "https://mynbc15.com/news/local/prichard-questions-validity-of-permit-issued-before-data-center-moratorium",
      "outlet": "NBC 15",
@@ -11533,8 +11926,29 @@
    "announced_date": null,
    "regulatory_body": "Bulloch County Board of Commissioners",
    "description": "The Bulloch County Board of Commissioners adopted a moratorium on new data center development. Verified: county moratorium blocks data center applications through Dec. 2026; county is drafting a data center ordinance.",
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-11",
+     "event": "Data Center Committee unanimously recommended a six-month extension of the moratorium on permitting data centers in unincorporated Bulloch County, which expires Dec. 31; commissioners hold a public hearing Dec. 1.",
+     "category": "Moratorium / local rules",
+     "url": "https://www.yahoo.com/news/us/articles/bulloch-county-consider-data-center-211601106.html"
+    },
+    {
+     "date": "2026-12-01",
+     "event": "Commission vote on moratorium extension.",
+     "category": "Upcoming",
+     "url": null
+    }
+   ],
    "related_news": [
+    {
+     "url": "https://www.yahoo.com/news/us/articles/bulloch-county-consider-data-center-211601106.html",
+     "outlet": "WSAV (via Yahoo)",
+     "headline": "Bulloch County to consider data center moratorium extension",
+     "summary": "Bulloch County committee recommends six-month extension of data center moratorium; commissioners hear it Dec. 1.",
+     "date": "2026-11-28",
+     "needs_headline": false
+    },
     {
      "url": "https://thecurrentga.org/2026/04/15/glynn-county-to-vote-on-zoning-residents-ask-to-delay-data-center-rule/",
      "outlet": "The Current",
@@ -12328,9 +12742,31 @@
      "event": "Voters elected Matt Gentry (Place 1) and Jim Zeigler (Place 2) to the Public Service Commission, which will administer the new data center contract rules taking effect Nov. 23; Tommy Tuberville, who campaigned on ending data center tax breaks and deferring to communities that reject projects, won the governor's race with 51.8 percent.",
      "category": "Election",
      "url": "https://www.alreporter.com/2026/11/03/alabama-election-coverage-2026-live-updates"
+    },
+    {
+     "date": "2026-11-20",
+     "event": "Alabama Power filed with the PSC to cut rates by $160 million starting with January 2027 bills (~$4/month for a typical residential customer), citing data center revenue; CFO Moses Feagin said the cut 'demonstrates the ability of large load data centers to promote positive benefits to all other customers.' Energy Alabama says the cut depends on ~$180 million in federal nuclear tax credits.",
+     "category": "Regulatory",
+     "url": "https://www.alreporter.com/2026/11/20/alabama-power-proposes-160-million-rate-cut"
     }
    ],
    "related_news": [
+    {
+     "url": "https://www.alreporter.com/2026/11/20/alabama-power-proposes-160-million-rate-cut",
+     "outlet": "Alabama Political Reporter",
+     "headline": null,
+     "summary": "Alabama Power proposes a $160 million rate cut citing expected data center revenue; Energy Alabama notes the cut depends on federal nuclear tax credits.",
+     "date": "2026-11-20",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.alreporter.com/2026/11/03/alabama-election-coverage-2026-live-updates",
+     "outlet": "Alabama Political Reporter",
+     "headline": "Alabama election coverage 2026: Live updates",
+     "summary": "Gentry and Zeigler elected to PSC; Tuberville wins governor's race campaigning against data center tax breaks.",
+     "date": "2026-11-03",
+     "needs_headline": false
+    },
     {
      "url": "https://insideclimatenews.org/news/23102026/alabamas-new-data-center-rules-still-leave-customers-in-the-dark-critics-say/",
      "outlet": "Inside Climate News",
@@ -12346,14 +12782,6 @@
      "summary": "PSC approved the review process 3-0.",
      "date": "2026-10-07",
      "needs_headline": true
-    },
-    {
-     "url": "https://www.alreporter.com/2026/11/03/alabama-election-coverage-2026-live-updates",
-     "outlet": "Alabama Political Reporter",
-     "headline": "Alabama election coverage 2026: Live updates",
-     "summary": "Gentry and Zeigler elected to PSC; Tuberville wins governor's race campaigning against data center tax breaks.",
-     "date": "2026-11-03",
-     "needs_headline": false
     }
    ],
    "last_updated": "2026-11-13"
@@ -12419,23 +12847,37 @@
    "investment_usd": null,
    "announced_date": null,
    "regulatory_body": "Irondale City Council; Irondale Planning and Zoning Commission",
-   "description": "Irondale, in Jefferson County east of Birmingham, is writing data center rules rather than pausing development. Mayor James Stewart Jr., who also chairs the Planning and Zoning Commission, called moratoriums “the easy way out,” and on Oct. 22, 2026 the commission recommended an 18-page ordinance drafted by Councilman Aaron Sims that defines facility types, requires closed-loop cooling, caps daytime noise below 50 decibels at the property line and sets setbacks from homes. The City Council is expected to vote in December. No data center has been proposed in the city, and Mr. Sims has said Irondale lacks the land for a large one.",
+   "description": "Irondale, in Jefferson County east of Birmingham, is writing data center rules rather than pausing development. Mayor James Stewart Jr., who also chairs the Planning and Zoning Commission, called moratoriums “the easy way out,” and on Oct. 22, 2026 the commission recommended an 18-page ordinance drafted by Councilman Aaron Sims that defines facility types, requires closed-loop cooling, caps daytime noise below 50 decibels at the property line and sets setbacks from homes. The City Council is expected to vote in December. No data center has been proposed in the city, and Mr. Sims has said Irondale lacks the land for a large one. The ordinance was adopted unanimously on Nov. 17, 2026.",
    "timeline": [
     {
      "date": "2026-10-22",
      "event": "Planning and Zoning Commission recommended the data center ordinance; council vote expected December.",
      "category": "Moratorium / local rules",
      "url": "https://abc3340.com/news/local/irondale-considers-data-center-rules-instead-of-development-moratorium"
+    },
+    {
+     "date": "2026-11-17",
+     "event": "City Council unanimously approved its data center ordinance: micro, medium and hyperscale classes, closed-loop cooling, noise caps of 50 dB day / 45 dB night, setbacks, and a community benefit agreement with annual certification. Mayor Stewart said he wants it to be a model for all 36 Jefferson County cities.",
+     "category": "Moratorium / local rules",
+     "url": "https://www.wbrc.com/2026/11/18/irondale-city-council-sets-rules-data-centers/"
     }
    ],
    "related_news": [
     {
-     "url": "https://www.govtech.com/artificial-intelligence/why-one-alabama-city-favors-regulation-over-data-center-ban",
-     "outlet": "GovTech (AL.com)",
-     "headline": null,
-     "summary": "Reported by GovTech / AL.com.",
-     "date": null,
-     "needs_headline": true
+     "url": "https://www.wbrc.com/2026/11/18/irondale-city-council-sets-rules-data-centers/",
+     "outlet": "WBRC Fox 6",
+     "headline": "Irondale City Council sets rules for data centers",
+     "summary": "Irondale unanimously adopts a data center ordinance with three size classes, closed-loop cooling requirements, noise caps and community benefit agreements.",
+     "date": "2026-11-18",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.wvtm13.com/article/alabama-irondale-data-center-ordinance-regulation-moratorium-proposal-concerns/74459951",
+     "outlet": "WVTM 13",
+     "headline": "Irondale sets rules for data centers before any are proposed, but resident raises loophole concerns",
+     "summary": "Irondale sets data center rules before any are proposed; a resident raises concerns about potential loopholes.",
+     "date": "2026-11-17",
+     "needs_headline": false
     },
     {
      "url": "https://abc3340.com/news/local/irondale-considers-data-center-rules-instead-of-development-moratorium",
@@ -12443,6 +12885,14 @@
      "headline": null,
      "summary": "Planning and Zoning Commission recommended the data center ordinance; council vote expected December.",
      "date": "2026-10-22",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.govtech.com/artificial-intelligence/why-one-alabama-city-favors-regulation-over-data-center-ban",
+     "outlet": "GovTech (AL.com)",
+     "headline": null,
+     "summary": "Reported by GovTech / AL.com.",
+     "date": null,
      "needs_headline": true
     }
    ],
@@ -12491,7 +12941,7 @@
   },
   {
    "id": "trk-ga-talbot-county-zoning-amendment-voided",
-   "name": "Talbot County: Data center zoning amendment voided by court",
+   "name": "Talbot County: Data center ordinance (second attempt after court voided first)",
    "aliases": [],
    "record_type": "policy",
    "state": "GA",
@@ -12516,16 +12966,28 @@
      "event": "Judge voided the data center zoning amendment by consent order; data centers not authorized in any Talbot County zoning district.",
      "category": "Legal",
      "url": "https://nowgeorgia.com/talbot-county-landowners-prevail-in-legal-data-center-dispute/"
+    },
+    {
+     "date": "2026-11-23",
+     "event": "Planning and Zoning Board recommended a new ordinance allowing hyperscale data centers, a month after a judge voided the first attempt; Georgia Sierra Club called the 200-foot buffer inadequate. County commissioners vote Dec. 7.",
+     "category": "Moratorium / local rules",
+     "url": "https://www.yahoo.com/news/us/articles/talbot-county-planning-commission-makes-151756560.html"
+    },
+    {
+     "date": "2026-12-07",
+     "event": "Board of Commissioners vote on new hyperscale data center ordinance.",
+     "category": "Upcoming",
+     "url": null
     }
    ],
    "related_news": [
     {
-     "url": "https://www.yahoo.com/news/us/articles/judge-orders-talbot-county-remove-190029846.html",
+     "url": "https://www.yahoo.com/news/us/articles/talbot-county-planning-commission-makes-151756560.html",
      "outlet": "Columbus Ledger-Enquirer (via Yahoo)",
-     "headline": null,
-     "summary": "Reported by Columbus Ledger-Enquirer (via Yahoo).",
-     "date": null,
-     "needs_headline": true
+     "headline": "Talbot County planning commission makes recommendation on data center ordinance",
+     "summary": "Planning commission recommends a new data center ordinance; commissioners vote Dec. 7.",
+     "date": "2026-11-24",
+     "needs_headline": false
     },
     {
      "url": "https://nowgeorgia.com/talbot-county-landowners-prevail-in-legal-data-center-dispute/",
@@ -12533,6 +12995,14 @@
      "headline": null,
      "summary": "Judge voided the data center zoning amendment by consent order; data centers not authorized in any Talbot County zoning district.",
      "date": "2026-10-22",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.yahoo.com/news/us/articles/judge-orders-talbot-county-remove-190029846.html",
+     "outlet": "Columbus Ledger-Enquirer (via Yahoo)",
+     "headline": null,
+     "summary": "Reported by Columbus Ledger-Enquirer (via Yahoo).",
+     "date": null,
      "needs_headline": true
     }
    ],
@@ -13018,6 +13488,419 @@
     }
    ],
    "last_updated": "2026-11-13"
+  },
+  {
+   "id": "trk-al-opelika-technology-park-west-point-parkway",
+   "name": "Opelika Technology Park (519-acre technology overlay district)",
+   "aliases": [],
+   "record_type": "project",
+   "state": "AL",
+   "locality": "Opelika (Lee County)",
+   "city": "Opelika",
+   "county": "Lee",
+   "lat": 32.645,
+   "lon": -85.378,
+   "location_approximate": true,
+   "developer": "Breland Companies (presenting as Opelika Technology Park); landowners Opelika Investment Properties LLC and OIP Properties I LLC",
+   "facility_type": "data_center",
+   "stage": "Under Consideration",
+   "map_phase": "Proposed",
+   "capacity_mw": null,
+   "investment_usd": null,
+   "announced_date": null,
+   "regulatory_body": "Opelika Planning Commission; Opelika City Council",
+   "description": "Breland Companies is asking Opelika to create a Technology Overlay District and apply it to 519 acres along Interstate 85, Andrews Road and West Point Parkway, the former Celebrate Alabama property, for what it calls Opelika Technology Park. The overlay would require at least 400 contiguous acres with high-voltage power, roads, water and sewer, and permit about 21 technology uses including semiconductors, aerospace, robotics, pharmaceutical manufacturing, research, data processing and data centers; Breland’s Shane Davis said the company is “actively pursuing” a data center and that the developer is asking the city for no funds or development agreement, though a future tenant could seek incentives. On Nov. 17, 2026 the Planning Commission recommended the district and the rezoning after police briefly cleared at least 150 people from the room; it attached conditions lowering noise limits to 55 dBA by day and 50 at night, requiring a 100-foot residential buffer, confining generator testing to weekday business hours, capping buildings at 75 feet and requiring conditional-use approval for each project. A decommissioning requirement was withdrawn. A Change.org petition opposing the rezoning had 5,083 verified signatures on the hearing day. The landowner sued the city in 2024 over a stalled retail project on the site, seeking more than $300 million; a Sept. 2, 2026 court filing says the parties are discussing an alternative development. The City Council must hold its own hearing and vote; no date has been set.",
+   "timeline": [
+    {
+     "date": "2026-11-16",
+     "event": "Planning Commission agenda item to add a Technology Overlay District and reclassify 519 acres as industrial.",
+     "category": "New proposal",
+     "url": "https://www.wsfa.com/2026/11/16/opelika-planning-commission-discuss-technology-overlay-district-tuesday/"
+    },
+    {
+     "date": "2026-11-17",
+     "event": "Planning Commission recommended the overlay district and rezoning with amended conditions.",
+     "category": "Approval / vote",
+     "url": "https://opelikaobserver.com/2026/11/19/opelika-residents-push-back-on-data-centers-as-commission-advances-technology-overlay-district/"
+    }
+   ],
+   "related_news": [
+    {
+     "url": "https://www.wsfa.com/2026/11/16/opelika-planning-commission-discuss-technology-overlay-district-tuesday/",
+     "outlet": "WSFA 12",
+     "headline": null,
+     "summary": "Opelika Planning Commission to discuss a technology overlay district.",
+     "date": "2026-11-16",
+     "needs_headline": true
+    },
+    {
+     "url": "https://opelikaobserver.com/2026/11/19/opelika-residents-push-back-on-data-centers-as-commission-advances-technology-overlay-district/",
+     "outlet": "Opelika Observer",
+     "headline": null,
+     "summary": "Residents push back on data centers as the commission advances the technology overlay district.",
+     "date": "2026-11-19",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.yahoo.com/news/us/articles/opelika-takes-step-toward-welcoming-120114497.html",
+     "outlet": "AL.com (via Yahoo)",
+     "headline": "Opelika takes step toward welcoming data centers, 'the elephant in the room'",
+     "summary": "AL.com reports on Opelika's move toward welcoming data centers.",
+     "date": "2026-11",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.change.org/p/oppose-the-proposed-data-center-rezoning-in-opelika-alabama",
+     "outlet": "Change.org (petition)",
+     "headline": "Oppose the Proposed Data Center Rezoning in Opelika, Alabama",
+     "summary": "Petition opposing the rezoning had 5,083 verified signatures on hearing day.",
+     "date": "2026-11",
+     "needs_headline": false
+    }
+   ],
+   "last_updated": "2026-12-01"
+  },
+  {
+   "id": "trk-ga-dade-county-industrial-park-masterworks",
+   "name": "Dade County Industrial Park data center (Masterworks Atlanta)",
+   "aliases": [],
+   "record_type": "project",
+   "state": "GA",
+   "locality": "Dade County (Trenton)",
+   "city": "Trenton",
+   "county": "Dade",
+   "lat": 34.872,
+   "lon": -85.509,
+   "location_approximate": true,
+   "developer": "Masterworks Atlanta LLC",
+   "facility_type": "data_center",
+   "stage": "Stopped or Paused",
+   "map_phase": "Stopped",
+   "capacity_mw": 300,
+   "investment_usd": null,
+   "announced_date": null,
+   "regulatory_body": "Dade County Industrial Development Authority; Dade County Commission",
+   "description": "Masterworks Atlanta LLC, a construction and renovation firm that had not built a data center before, held a letter of intent from the Dade County Industrial Development Authority to study about 200 acres in the county industrial park for a 300 MW data center. After residents organized against it, the authority voted unanimously on Nov. 16, 2026 to rescind the letter, ending the proposal, and a Nov. 23 public meeting was canceled. The County Commission has separately discussed a 90-day data center moratorium; it was scheduled for introduction Nov. 5 and pushed to the Dec. 3 meeting.",
+   "timeline": [
+    {
+     "date": "2026-11-16",
+     "event": "IDA unanimously rescinded its letter of intent.",
+     "category": "Withdrawn / canceled",
+     "url": "https://www.local3news.com/local-news/update-dade-county-ida-retracts-support-for-data-center-development/article_d92fddbf-afd4-45ef-aafd-1d974ffe0fd6.html"
+    },
+    {
+     "date": "2026-11-24",
+     "event": "Residents rallied for clear rules; moratorium discussion moved to Dec. 3.",
+     "category": "Community",
+     "url": "https://www.local3news.com/local-news/dade-county-residents-protest-possible-data-center-developments/article_4e5f6d7d-c986-418d-b9a5-b7d09934aed1.html"
+    },
+    {
+     "date": "2026-12-03",
+     "event": "County Commission takes up 90-day moratorium.",
+     "category": "Upcoming",
+     "url": null
+    }
+   ],
+   "related_news": [
+    {
+     "url": "https://www.local3news.com/local-news/update-dade-county-ida-retracts-support-for-data-center-development/article_d92fddbf-afd4-45ef-aafd-1d974ffe0fd6.html",
+     "outlet": "Local 3 News",
+     "headline": null,
+     "summary": "Dade County IDA retracts support for the data center development.",
+     "date": "2026-11-16",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.local3news.com/local-news/dade-county-residents-protest-possible-data-center-developments/article_4e5f6d7d-c986-418d-b9a5-b7d09934aed1.html",
+     "outlet": "Local 3 News",
+     "headline": null,
+     "summary": "Residents protest possible data center developments in Dade County.",
+     "date": "2026-11-24",
+     "needs_headline": true
+    },
+    {
+     "url": "https://newschannel9.com/news/local/dade-county-commissioner-pushes-data-center-moratorium-cites-need-to-pause-projects",
+     "outlet": "NewsChannel 9",
+     "headline": null,
+     "summary": "A Dade County commissioner pushes for a data center moratorium.",
+     "date": null,
+     "needs_headline": true
+    },
+    {
+     "url": "https://foxchattanooga.com/news/local/dade-county-considers-90-day-moratorium-as-data-center-proposal-advances",
+     "outlet": "FOX Chattanooga",
+     "headline": null,
+     "summary": "Dade County considers a 90-day moratorium as the data center proposal advances.",
+     "date": null,
+     "needs_headline": true
+    }
+   ],
+   "last_updated": "2026-12-01"
+  },
+  {
+   "id": "trk-al-alabama-power-74-mile-transmission-line-calera",
+   "name": "Calera: Alabama Power 74-mile transmission line (Fenn Church dispute)",
+   "aliases": [],
+   "record_type": "policy",
+   "state": "AL",
+   "locality": "Calera (Shelby County)",
+   "city": "Calera",
+   "county": "Shelby",
+   "lat": 33.1029,
+   "lon": -86.7533,
+   "location_approximate": true,
+   "developer": null,
+   "facility_type": null,
+   "stage": "",
+   "map_phase": "Policy",
+   "capacity_mw": null,
+   "investment_usd": null,
+   "announced_date": null,
+   "regulatory_body": "Shelby County Circuit Court (Judge Jonathan Spann); Alabama Supreme Court",
+   "description": "Alabama Power is building a $248 million, 74-mile transmission line through Shelby County that it says must be in service by May 2027 to relieve grid overloading; the company has not said which customers it serves. Calera landowner Fenn Church, awarded $425,435 for the right of way through condemnation, has physically blocked crews clearing trees on his land, and on Nov. 24 parked two semi-trailers across the access route, saying “we’ve got to have data centers, but don’t build them in people’s backyards.” After Judge Jonathan Spann declined on Nov. 9 to order Church to stay 300 feet from crews, Alabama Power filed an emergency motion and mandamus petition with the Alabama Supreme Court on Nov. 18 asking it to restrain Church directly or order the judge to, and asked for action by Nov. 25. The underlying condemnation case is unresolved.",
+   "timeline": [
+    {
+     "date": "2026-11-09",
+     "event": "Judge denied Alabama Power's restraining order request.",
+     "category": "Legal",
+     "url": "https://www.wvtm13.com/article/alabama-power-restraining-order-denied-appeal-filed/74399931"
+    },
+    {
+     "date": "2026-11-18",
+     "event": "Alabama Power filed an emergency motion with the Alabama Supreme Court.",
+     "category": "Legal",
+     "url": "https://abc3340.com/news/local/alabama-power-seeks-immediate-supreme-court-action-in-fenn-church-dispute"
+    },
+    {
+     "date": "2026-11-24",
+     "event": "Church parked two semi-trailers to block access.",
+     "category": "Local action",
+     "url": null
+    }
+   ],
+   "related_news": [
+    {
+     "url": "https://www.wvtm13.com/article/alabama-power-restraining-order-denied-appeal-filed/74399931",
+     "outlet": "WVTM 13",
+     "headline": null,
+     "summary": "Judge denied Alabama Power's restraining order; company appeals.",
+     "date": "2026-11-09",
+     "needs_headline": true
+    },
+    {
+     "url": "https://abc3340.com/news/local/alabama-power-seeks-immediate-supreme-court-action-in-fenn-church-dispute",
+     "outlet": "ABC 33/40",
+     "headline": null,
+     "summary": "Alabama Power seeks immediate Supreme Court action in the Fenn Church dispute.",
+     "date": "2026-11-20",
+     "needs_headline": true
+    },
+    {
+     "url": "https://www.shelbycountyreporter.com/news/ongoing-legal-battle-leads-judge-to-deny-restraining-order-in-church-vs-alabama-power-2dd7959f",
+     "outlet": "Shelby County Reporter",
+     "headline": null,
+     "summary": "Ongoing legal battle as judge denies restraining order in Church vs. Alabama Power.",
+     "date": null,
+     "needs_headline": true
+    }
+   ],
+   "last_updated": "2026-12-01"
+  },
+  {
+   "id": "trk-ga-marietta-data-center-moratorium",
+   "name": "Marietta: Data center moratorium extended through 2027",
+   "aliases": [],
+   "record_type": "policy",
+   "state": "GA",
+   "locality": "Marietta (Cobb County)",
+   "city": "Marietta",
+   "county": "Cobb",
+   "lat": 33.9526,
+   "lon": -84.5499,
+   "location_approximate": true,
+   "developer": null,
+   "facility_type": null,
+   "stage": "Stopped or Paused",
+   "map_phase": "Stopped",
+   "capacity_mw": null,
+   "investment_usd": null,
+   "announced_date": null,
+   "regulatory_body": "Marietta City Council",
+   "description": "The Marietta City Council voted unanimously on Nov. 12, 2026 to extend the city’s data center moratorium through Dec. 31, 2027, abandoning a staff proposal to end the pause and allow data centers only in heavy industrial zones. Residents thanked the council but criticized how the issue was handled, and one council member called it “an issue of public trust.” The council had adopted the original moratorium in July 2026.",
+   "timeline": [
+    {
+     "date": "2026-11-12",
+     "event": "City Council unanimously extended the data center moratorium through Dec. 31, 2027.",
+     "category": "Moratorium / local rules",
+     "url": "https://www.wsbradio.com/news/local/marietta-city-council-unanimously-extends-data-center-moratorium-through-2027/7YJ4TNAXMNE67G2G4OXFOPEUUE/"
+    }
+   ],
+   "related_news": [
+    {
+     "url": "https://www.wsbradio.com/news/local/marietta-city-council-unanimously-extends-data-center-moratorium-through-2027/7YJ4TNAXMNE67G2G4OXFOPEUUE/",
+     "outlet": "WSB Radio",
+     "headline": "Marietta City Council unanimously extends data center moratorium through 2027",
+     "summary": "Marietta extends the moratorium through Dec. 31, 2027, dropping a plan to end the pause.",
+     "date": "2026-11-13",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.fox5atlanta.com/news/marietta-extends-data-center-moratorium-through-2027",
+     "outlet": "FOX 5 Atlanta",
+     "headline": null,
+     "summary": "Marietta extends the data center moratorium through 2027.",
+     "date": "2026-11-13",
+     "needs_headline": true
+    }
+   ],
+   "last_updated": "2026-12-01"
+  },
+  {
+   "id": "trk-ga-lee-county-data-center-moratorium",
+   "name": "Lee County: Data center moratorium extended to June 30, 2027",
+   "aliases": [],
+   "record_type": "policy",
+   "state": "GA",
+   "locality": "Lee County (Leesburg)",
+   "city": "Leesburg",
+   "county": "Lee",
+   "lat": 31.7321,
+   "lon": -84.1708,
+   "location_approximate": true,
+   "developer": null,
+   "facility_type": null,
+   "stage": "Stopped or Paused",
+   "map_phase": "Stopped",
+   "capacity_mw": null,
+   "investment_usd": null,
+   "announced_date": null,
+   "regulatory_body": "Lee County Board of Commissioners",
+   "description": "Lee County commissioners, in southwest Georgia north of Albany, extended the county’s moratorium on data centers to June 30, 2027 on Nov. 10, 2026, the second extension, to finish drafting a data center ordinance; the pause ends early if the ordinance is adopted first. Neighboring Albany has had a 12-month pause since July 28, 2026.",
+   "timeline": [
+    {
+     "date": "2026-11-10",
+     "event": "Commissioners extended the data center moratorium to June 30, 2027.",
+     "category": "Moratorium / local rules",
+     "url": "https://www.walb.com/2026/11/11/lee-county-commissioners-extend-moratorium-data-centers-into-next-summer/"
+    }
+   ],
+   "related_news": [
+    {
+     "url": "https://www.walb.com/2026/11/11/lee-county-commissioners-extend-moratorium-data-centers-into-next-summer/",
+     "outlet": "WALB",
+     "headline": "Lee County Board of Commissioners extends moratorium on data centers to end of next June",
+     "summary": "Lee County extends its data center moratorium to June 30, 2027.",
+     "date": "2026-11-11",
+     "needs_headline": false
+    }
+   ],
+   "last_updated": "2026-12-01"
+  },
+  {
+   "id": "trk-ga-dalton-data-center-moratorium-tabled",
+   "name": "Dalton: Proposed 180-day data center moratorium tabled",
+   "aliases": [],
+   "record_type": "policy",
+   "state": "GA",
+   "locality": "Dalton (Whitfield County)",
+   "city": "Dalton",
+   "county": "Whitfield",
+   "lat": 34.7698,
+   "lon": -84.9702,
+   "location_approximate": true,
+   "developer": null,
+   "facility_type": null,
+   "stage": "",
+   "map_phase": "Policy",
+   "capacity_mw": null,
+   "investment_usd": null,
+   "announced_date": null,
+   "regulatory_body": "Dalton City Council",
+   "description": "On Nov. 16, 2026 Dalton’s mayor broke a tie to table indefinitely a proposed 180-day moratorium on data centers, with council members citing the city’s utility and infrastructure position; officials said no data center company is seeking to build in the city. Whitfield County, which surrounds Dalton, hosts the CoreWeave/Core Scientific site on Old Tilton Road.",
+   "timeline": [
+    {
+     "date": "2026-11-16",
+     "event": "Mayor broke a tie to table indefinitely a proposed 180-day data center moratorium.",
+     "category": "Moratorium / local rules",
+     "url": "https://www.timesfreepress.com/news/2026/nov/17/dalton-city-council-tables-data-center-moratorium-indefinitely/"
+    }
+   ],
+   "related_news": [
+    {
+     "url": "https://www.timesfreepress.com/news/2026/nov/17/dalton-city-council-tables-data-center-moratorium-indefinitely/",
+     "outlet": "Chattanooga Times Free Press",
+     "headline": "Dalton City Council tables data center moratorium indefinitely",
+     "summary": "Mayor's tie-breaking vote tables the proposed 180-day moratorium indefinitely.",
+     "date": "2026-11-17",
+     "needs_headline": false
+    },
+    {
+     "url": "https://daltoncitizen.com/2026/11/18/data-center-tax-breaks-on-hold-as-dalton-tables-moratorium/",
+     "outlet": "Dalton Citizen",
+     "headline": null,
+     "summary": "Data center tax breaks on hold as Dalton tables the moratorium.",
+     "date": "2026-11-18",
+     "needs_headline": true
+    },
+    {
+     "url": "https://newschannel9.com/news/local/infrastructure-and-utility-concerns-spur-dalton-council-to-table-data-center-moratorium",
+     "outlet": "NewsChannel 9",
+     "headline": null,
+     "summary": "Infrastructure and utility concerns spur Dalton council to table the moratorium.",
+     "date": null,
+     "needs_headline": true
+    }
+   ],
+   "last_updated": "2026-12-01"
+  },
+  {
+   "id": "trk-ga-columbia-county-data-center-ordinance-rewrite",
+   "name": "Columbia County: One-year moratorium dropped in favor of ordinance rewrite",
+   "aliases": [],
+   "record_type": "policy",
+   "state": "GA",
+   "locality": "Columbia County (Evans)",
+   "city": "Evans",
+   "county": "Columbia",
+   "lat": 33.5337,
+   "lon": -82.1307,
+   "location_approximate": true,
+   "developer": null,
+   "facility_type": null,
+   "stage": "",
+   "map_phase": "Policy",
+   "capacity_mw": null,
+   "investment_usd": null,
+   "announced_date": null,
+   "regulatory_body": "Columbia County Board of Commissioners",
+   "description": "Columbia County commissioners, who approved Google’s White Oak campus and the Pumpkin Technology Campus earlier in 2026, considered Resolution 26-30, a one-year pause on new data center zoning applications, in November 2026. At committee meetings the week of Nov. 24 they set the moratorium aside and instead authorized staff to begin drafting a zoning amendment governing how and where large data centers may be built; new applications can still be filed meanwhile. Commissioners were scheduled to continue the discussion Dec. 1, and Google scheduled an announcement in the county for Dec. 2 on energy infrastructure, electricity affordability and local economic commitments.",
+   "timeline": [
+    {
+     "date": "2026-11-24",
+     "event": "Commissioners set aside Resolution 26-30 (one-year moratorium) and authorized staff to draft a data center zoning amendment instead.",
+     "category": "Moratorium / local rules",
+     "url": "https://www.wrdw.com/2026/11/30/columbia-county-leaders-revisit-data-center-rules-google-plans-big-announcement/"
+    }
+   ],
+   "related_news": [
+    {
+     "url": "https://www.wrdw.com/2026/11/30/columbia-county-leaders-revisit-data-center-rules-google-plans-big-announcement/",
+     "outlet": "WRDW",
+     "headline": "Columbia County leaders to revisit data center rules as Google plans big announcement",
+     "summary": "Commissioners drop the moratorium and start drafting zoning rules; Google plans a Dec. 2 announcement.",
+     "date": "2026-11-30",
+     "needs_headline": false
+    },
+    {
+     "url": "https://www.yahoo.com/news/us/articles/data-center-ordinance-change-moves-090146935.html",
+     "outlet": "Augusta Chronicle (via Yahoo)",
+     "headline": "Data center ordinance change moves ahead in Columbia County",
+     "summary": "Data center ordinance rewrite moves ahead in Columbia County.",
+     "date": null,
+     "needs_headline": false
+    }
+   ],
+   "last_updated": "2026-12-01"
   }
  ],
  "legend": {
